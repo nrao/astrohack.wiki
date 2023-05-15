@@ -14,9 +14,12 @@
 
 2. Look at the builds and be sure that the latest build is started and passing.
 ![readthedocs_build](https://github.com/casangi/astrohack/assets/2530451/9b93fdf1-dae7-4bbd-9c88-aa3f7aba23ef)
-## PYPI
+## PYPI & Beyond
 
+1. Check [pypi](https://pypi.org/project/astrohack/) to see that the latest version of thee code appears.
+![pypi](https://github.com/casangi/astrohack/assets/2530451/d3506c24-d00a-44ef-976a-37e93c110528)
 
+2. Lately, run the [stakeholder notebook](https://colab.research.google.com/github/casangi/astrohack/blob/main/docs/tutorial_vla.ipynb) hosted on google-colab to be sure there are no errors.
 
 
 
