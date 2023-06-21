@@ -19,18 +19,20 @@ and if this happens.... it should return an error...
 ## API: [extract_holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html)
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
 ### User-stories
-1. I will run extract_holog to ... extract ... using .. for ....I expect ...as return....
+1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html). As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data.
 ...
 
 
 **Test Scenarios**
-1. ..
-..
+1. The user provides a measurement file of holography data from one of the supported antennas, VLA, ALMA with the intention of extracting the full holography data.
+2. The user provides a measurement file of holography data from one of the supported antennas, VLA, ALMA with the intention of extracting a subset of holography data.
+
 
 **Test Cases**
-* ..
-* ..
-* ..
+* Extract holography data from VLA data.
+* Extract holography data from ALMA data.
+* Extract holography data from OTF data.
+* Extract holography data from ngVLA data (future).
 
 ## API: [holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/holog/index.html)
 `holog(holog_name, grid_size=None, cell_size=None, image_name=None, padding_factor=50, grid_interpolation_mode='linear', chan_average=True, chan_tolerance_factor=0.005, scan_average=True, ant_id=None, ddi=None, to_stokes=True, apply_mask=True, phase_fit=True, overwrite=False, parallel=False)`
