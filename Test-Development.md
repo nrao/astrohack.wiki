@@ -20,7 +20,6 @@ and if this happens.... it should return an error...
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
 ### User-stories
 1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html). As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data.
-...
 
 
 **Test Scenarios**
