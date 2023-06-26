@@ -21,9 +21,9 @@
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
 ### User-stories
 1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html). 
-2. As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data containing....only..... As return I expect.....
-3. As a user I will run extract_holog and reuse the point zarr....using data from VLA/ALMA supported antennas with the intention of extracting the full holography data, using parameter (a, b, c). The output should contain.....
-4. As a user I will run the extract_holog using the nearest baseline average of data from (VLA, ALMA, ??) to get ....I expect... as a result.
+2. As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data. As return I expect a holography mds object containing only the specified subset of data.
+3. As a user, I will run extract_holog, with reuse the point.zarr, using data from VLA/ALMA supported antennas with the intention of extracting the full holography data, using parameter (a, b, c). The output should contain.....
+4. As a user I will run extract_holog using the nearest baseline average of data from (VLA, ALMA, ...). Returned will be data based on only the nearest baselines as a result.
 
 
 **Test Cases**
@@ -35,10 +35,13 @@
 ## API: [holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/holog/index.html)
 `holog(holog_name, grid_size=None, cell_size=None, image_name=None, padding_factor=50, grid_interpolation_mode='linear', chan_average=True, chan_tolerance_factor=0.005, scan_average=True, ant_id=None, ddi=None, to_stokes=True, apply_mask=True, phase_fit=True, overwrite=False, parallel=False)`
 ### User-stories
-1. I will run holog to process extracted holography data from (VLA or ALMA) and return an astrohack image file. I expect the astrohack image file to be created on disk. The holog function should calculate the correct grid and cell size when compared to known values in the test file. The known values are provided by ....
-2. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 100...., which should affect..... I expect the astrohack image to be ...
-3. I will run holog to process extracted holography data and will apply a mask ....I expect a returned image....
-4. I will run holog to process extracted holography data with cell_size ? ......
+1. I will run holog to process extracted holography data from (VLA or ALMA) and return an astrohack image file. I expect the astrohack image file to be created on disk. The holog function should calculate the correct grid and cell size when compared to known values in the test file. The known values are provided by a test json file available via the the astrohack utility download function. 
+
+`astrohack.gdown_utils.download(file='holog_numerical_verification.json')`
+
+2. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 100, which should affect the resolution of the resulting image. 
+3. I will run holog to process extracted holography data and will apply a mask. I expect a returned image to be nulled outside of the mask radius.
+4. I will run holog to process extracted holography data with a user specified cell_size. The resulting image will have the specified cell size.
 
 
 **Test Cases**
