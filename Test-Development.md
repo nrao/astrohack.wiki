@@ -84,10 +84,10 @@
 
 `fix_pointing_table(ms_name, reference_antenna)`
 ### User-stories
-1. I will open a holog file to ... ... using .. for ....I expect ...as return....
-2. I will open an image to ... ... using .. for ....I expect ...as return....
-3. I will open a panel to ... ... using .. for ....I expect ...as return....
-4. I will open a file to ... ... using .. for ....I expect ...as return....
+1. I will open a holog file to access the holography multiple dataset. I expect the function to to return a holography multiple dataset.
+2. I will open a image file to access the image multiple dataset. I expect the function to to return a image multiple dataset.
+3. I will open a panel file to access the panel multiple dataset. I expect the function to to return a panel multiple dataset.
+4. I will open a pointing file to access the pointing multiple dataset. I expect the function to to return a pointing multiple dataset.
 
 
 
