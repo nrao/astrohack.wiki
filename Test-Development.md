@@ -37,7 +37,7 @@
 ### User-stories
 1. I will run holog to process extracted holography data from (VLA or ALMA) and return an astrohack image file. I expect the astrohack image file to be created on disk. The holog function should calculate the correct grid and cell size when compared to known values in the test file. The known values are provided by a test json file available via the the astrohack utility download function. 
 
-`astrohack.gdown_utils.download(file='holog_numerical_verification.json')`
+     `astrohack.gdown_utils.download(file='holog_numerical_verification.json')`
 
 2. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 100, which should affect the resolution of the resulting image. 
 3. I will run holog to process extracted holography data and will apply a mask. I expect a returned image to be nulled outside of the mask radius.
