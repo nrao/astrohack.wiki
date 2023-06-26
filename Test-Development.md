@@ -2,71 +2,71 @@
 ## API: [astrohack_local_client](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/astrohack_client/index.html)
 `astrohack_local_client(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
 ### User-stories
-1. I will run astrohack_local_client with N cores and with a memory_limit of M GB to create and instance of the astrohack Dask client. 
+1. I will run astrohack_local_client with N cores and with a memory_limit of M GB to create and instance of the astrohack Dask client. If the Client is instantiated correctly, i.e. it spawns at the default address without any errors.
+2. I will run astrohack_local_client when another instance of the client exists and will receive an error.....
+3. I will run astrohack_local_client and log the messages in the terminal....
+4. ...
+5. ....
 
-**Test Scenarios**
-1. The user will attempt to instantiate the astrohack client.
 
 **Test Cases**
-* Client is instantiated correctly, ie. it spawn at the default address with no errors.
-* Client properly checks that another instance is not already running and acts accordingly.
+* `test_astrohack_local_client_default(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`: Client is instantiated correctly, ie. it spawn at the default address with no errors.
+* `test_astrohack_local_client_two_instances(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`: Client properly checks that another instance is not already running and acts accordingly.
+* `test_astrohack_local_client_log_true(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
+* `test_astrohack_local_client_log_false(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
+* `test_astrohack_local_client_log_file(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
+
 
 ## API: [extract_holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html)
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
 ### User-stories
-1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html). As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data.
-
-
-**Test Scenarios**
-1. The user provides a measurement file of holography data from one of the supported antennas, VLA, ALMA with the intention of extracting the full holography data.
-2. The user provides a measurement file of holography data from one of the supported antennas, VLA, ALMA with the intention of extracting a subset of holography data.
+1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html). 
+2. As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data containing....only..... As return I expect.....
+3. As a user I will run extract_holog and reuse the point zarr....using data from VLA/ALMA supported antennas with the intention of extracting the full holography data, using parameter (a, b, c). The output should contain.....
+4. As a user I will run the extract_holog using the nearest baseline average of data from (VLA, ALMA, ??) to get ....I expect... as a result.
 
 
 **Test Cases**
-* Extract holography data from VLA data.
-* Extract holography data from ALMA data.
-* Extract holography data from OTF data.
-* Extract holography data from ngVLA data (future).
+* `test_extract_holog_vla_...(ms_name='vla..ms'...params for user-story 1), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
+* `test_extract_holog_alma_...(ms_name='alma..ms',....params for user-story 2), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
+* `test_extract_holog_otf_...(ms_name='??',....params for user-story #), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
+* `test_extract_holog_ngvla_...(ms_name='sim_ngvla',....params for user-story #), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
 
 ## API: [holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/holog/index.html)
 `holog(holog_name, grid_size=None, cell_size=None, image_name=None, padding_factor=50, grid_interpolation_mode='linear', chan_average=True, chan_tolerance_factor=0.005, scan_average=True, ant_id=None, ddi=None, to_stokes=True, apply_mask=True, phase_fit=True, overwrite=False, parallel=False)`
 ### User-stories
-1. I will run holog to process extracted holography data and return an astrohack image file. I expect the astrohack image file to be created on disk.
+1. I will run holog to process extracted holography data from (VLA or ALMA) and return an astrohack image file. I expect the astrohack image file to be created on disk. The holog function should calculate the correct grid and cell size when compared to known values in the test file. The known values are provided by ....
+2. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 100...., which should affect..... I expect the astrohack image to be ...
+3. I will run holog to process extracted holography data and will apply a mask ....I expect a returned image....
+4. I will run holog to process extracted holography data with cell_size ? ......
 
-**Test Scenarios**
-1. The user processes extracted holography data and creates an astrohack image file.
 
 **Test Cases**
-* The holog function should calculate the correct grid and cell size when compared to known values in the test file.
-* The holog function should calculate the correct center pixel when compared to known value in the test file.
+* `test_holog(params for test user-story 1)`
+* `test_holog(params for test user-story 2)`
+* `test_holog(params for test user-story 2)`
+* `test_holog(params for test user-story 3)`
 
 
 ## API: [panel](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html)
 `panel(image_name, panel_name=None, cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=False)`
 ### User-stories
 1. I will run panel to ... ... using .. for ....I expect ...as return....
-...
+2. I will run panel to ... ... using .. for ....I expect ...as return....
 
 
-**Test Scenarios**
-1. ..
-..
 
 **Test Cases**
-* ..
-* ..
-* ..
+* `test_panel_...(params for user story 1)`
+* `test_panel_...(params for user story 1)`
+* `test_panel_...(params for user story 1)`
 
 ## API: [aips_holog_to_astrohack](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html#astrohack.panel.aips_holog_to_astrohack)
 `aips_holog_to_astrohack(amp_image, dev_image, telescope_name, holog_name, overwrite=False)`
 ### User-stories
 1. I will run to ... extract ... using .. for ....I expect ...as return....
-...
+2. I will run to ... extract ... using .. for ....I expect ...as return....
 
-
-**Test Scenarios**
-1. ..
-..
 
 **Test Cases**
 * ..
@@ -85,16 +85,17 @@
 `fix_pointing_table(ms_name, reference_antenna)`
 ### User-stories
 1. I will open a holog file to ... ... using .. for ....I expect ...as return....
-...
+2. I will open an image to ... ... using .. for ....I expect ...as return....
+3. I will open a panel to ... ... using .. for ....I expect ...as return....
+4. I will open a file to ... ... using .. for ....I expect ...as return....
 
 
-**Test Scenarios**
-1. ..
-..
 
 **Test Cases**
-* ..
-* ..
+* `test_dio_open_holog()`
+* `test_dio_open_image()`
+* `test_dio_open_panel()`
+* `test_dio_open_ponting()`
 
 # Stakeholders Tests
 # Benchmark Performance Tests
