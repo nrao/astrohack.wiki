@@ -88,8 +88,7 @@
 2. I will open a image file to access the image multiple dataset. I expect the function to to return a image multiple dataset.
 3. I will open a panel file to access the panel multiple dataset. I expect the function to to return a panel multiple dataset.
 4. I will open a pointing file to access the pointing multiple dataset. I expect the function to to return a pointing multiple dataset.
-
-
+5. I will run `fix_pointing_table(...)` to zero out pointing values for a list of reference antennas.
 
 **Test Cases**
 * `test_dio_open_holog()`
