@@ -20,17 +20,22 @@
 ## API: [extract_holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html)
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
 ### User-stories
-1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html). 
+1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html).  This is done for the following: VLA, ALMA, OTF, ngVLA
 2. As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data. As return I expect a holography mds object containing only the specified subset of data.
-3. As a user, I will run extract_holog, with reuse the point.zarr, using data from VLA/ALMA supported antennas with the intention of extracting the full holography data, using parameter (a, b, c). The output should contain.....
-4. As a user I will run extract_holog using the nearest baseline average of data from (VLA, ALMA, ...). Returned will be data based on only the nearest baselines as a result.
-
+3. As a user, I will run extract_holog and want to specify a subset of ddi values, using data from VLA/ALMA supported antennas with the intention of extracting a subset off the holography data. The output should contain a subset of data defined by the ddi values.
+4. As a user I will run extract_holog using the baseline average distance as a filter for the data from (VLA, ALMA, ...). Returned will be data based on only the baselines with this average distance, as a result.
+5. As a user I will run extract_holog using the nearest baseline average of data from (VLA, ALMA, ...). Returned will be data based on only the nearest baselines as a result.
+6. As a user I will run extract_holog for the data from (VLA, ALMA, ...) with the intent of **not** overwriting existing data. If data exists it will not be overwritten.
+7.  As a user I will run extract_holog for the data from (VLA, ALMA, ...) with the intent of overwriting existing data. If data exists it will be overwritten.
 
 **Test Cases**
-* `test_extract_holog_vla_...(ms_name='vla..ms'...params for user-story 1), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
-* `test_extract_holog_alma_...(ms_name='alma..ms',....params for user-story 2), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
-* `test_extract_holog_otf_...(ms_name='??',....params for user-story #), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
-* `test_extract_holog_ngvla_...(ms_name='sim_ngvla',....params for user-story #), holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, point_name=None, data_column='CORRECTED_DATA', parallel=False, reuse_point_zarr=False, overwrite=False)`
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name='output_holog_test.holog', data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+*`test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=None, ddi=[list_of_relevant_ddi_values], baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=baseline_average_distance, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=number_of_bearest_antenna, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+*  `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+*   `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=True)`
 
 ## API: [holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/holog/index.html)
 `holog(holog_name, grid_size=None, cell_size=None, image_name=None, padding_factor=50, grid_interpolation_mode='linear', chan_average=True, chan_tolerance_factor=0.005, scan_average=True, ant_id=None, ddi=None, to_stokes=True, apply_mask=True, phase_fit=True, overwrite=False, parallel=False)`
