@@ -72,14 +72,11 @@
 ## API: [aips_holog_to_astrohack](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html#astrohack.panel.aips_holog_to_astrohack)
 `aips_holog_to_astrohack(amp_image, dev_image, telescope_name, holog_name, overwrite=False)`
 ### User-stories
-1. I will run to ... extract ... using .. for ....I expect ...as return....
-2. I will run to ... extract ... using .. for ....I expect ...as return....
+1. As a user, I will convert FITS amplitude and deviation files from AIPS’s HOLOG task and return am astrohack format .image.zarr file that can be read by panel. 
 
 
 **Test Cases**
-* ..
-* ..
-* ..
+* `aips_holog_to_astrohack(amp_image, dev_image, telescope_name, holog_name, overwrite=False)`
 
 ## API: [dio](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/dio/index.html)
 `open_holog(file)`
