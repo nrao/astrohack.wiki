@@ -2,20 +2,32 @@
 ## API: [astrohack_local_client](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/astrohack_client/index.html)
 `astrohack_local_client(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
 ### User-stories
-1. I will run astrohack_local_client with N cores and with a memory_limit of M GB to create an instance of the astrohack Dask client. If the Client is instantiated correctly, i.e. it spawns at the default address without any errors and the messages will be logged in the terminal.
-2. I will run astrohack_local_client when another instance of the client exists and will receive an error.....
-3. I will run astrohack_local_client and log the messages in the terminal....
-4. ...
-5. ....
+1. I will run astrohack_local_client with N cores and with a memory_limit of M GB to create an instance of the astrohack Dask client. If the Client is instantiated correctly, it spawns at the default address without any errors.
+2. I will run astrohack_local_client with N cores and with a memory_limit of M GB to create an instance of the astrohack Dask client. The Client is instantiated correctly, it spawns at the default address without any errors and the messages will be logged in the terminal.
+3.  I will run astrohack_local_client with N cores and with a memory_limit of M GB to create an instance of the astrohack Dask client. The Client is instantiated correctly, it spawns at the default address without any errors and `Dask` temporary files are written to `dask_local_dir`.
 
 
 **Test Cases**
-* `test_astrohack_local_client_default(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`: Client is instantiated correctly, ie. it spawn at the default address with no errors.
-* `test_astrohack_local_client_two_instances(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`: Client properly checks that another instance is not already running and acts accordingly.
-* `test_astrohack_local_client_log_true(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
-* `test_astrohack_local_client_log_false(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
-* `test_astrohack_local_client_log_file(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
+* `test_astrohack_local_client_default(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
+* `test_astrohack_local_client_two_instances(cores=None, memory_limit=None, dask_local_dir=None, log_parms={}, worker_log_parms={})`
+* `test_astrohack_local_client_log_true(cores=None, memory_limit=None, dask_local_dir=dask_test_dir, log_parms={}, worker_log_parms={})`
 
+## API: [extract_pointing](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_pointing/index.html)
+`extract_pointing(ms_name, point_name=None, parallel=False, overwrite=False)`
+### User-stories
+1. I will run extract_pointing to extract pointing data from the input measurement file. As a return I expect a pointing multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_pointing/index.html).  This is done for the following: VLA, ALMA, OTF, ngVLA
+2. As a user, I will sometimes specify the pointing name. As a return I expect a pointing astrohack file of the given name on disk.
+3. As a user I will run extract_pointing for the data from (VLA, ALMA, ...) with the intent of **not** overwriting existing data. If data exists it will not be overwritten.
+4.  As a user I will run extract_pointing for the data from (VLA, ALMA, ...) with the intent of overwriting existing data. If data exists it will be overwritten.
+
+**Test Cases**
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name='output_holog_test.holog', data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+*`test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=None, ddi=[list_of_relevant_ddi_values], baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=baseline_average_distance, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=number_of_bearest_antenna, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+*  `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
+*   `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=True)`
 
 ## API: [extract_holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html)
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
