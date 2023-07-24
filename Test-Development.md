@@ -21,13 +21,26 @@
 4.  As a user I will run extract_pointing for the data from (VLA, ALMA, ...) with the intent of overwriting existing data. If data exists it will be overwritten.
 
 **Test Cases**
-* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name='output_holog_test.holog', data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
-* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
-*`test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=None, ddi=[list_of_relevant_ddi_values], baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
-* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=baseline_average_distance, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
-* `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=number_of_bearest_antenna, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
-*  `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
-*   `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=test_holog_obs_dict, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=True)`
+* `extract_pointing(
+ms_name='J1924-2914.ms.calibrated.split.SPW3',
+parallel=False,
+overwrite=False,
+)`
+* `extract_pointing(
+ms_name='J1924-2914.ms.calibrated.split.SPW3',
+point_name='pointing_test.point.zarr',
+overwrite=False,
+)`
+* `extract_pointing(
+ms_name='J1924-2914.ms.calibrated.split.SPW3',
+parallel=False,
+overwrite=False,
+)`
+* `extract_pointing(
+ms_name='J1924-2914.ms.calibrated.split.SPW3',
+parallel=False,
+overwrite=True,
+)`
 
 ## API: [extract_holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html)
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
