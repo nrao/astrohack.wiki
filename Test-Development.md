@@ -45,13 +45,12 @@ overwrite=True,
 ## API: [extract_holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html)
 `extract_holog(ms_name, holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name=None, data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
 ### User-stories
-1. I will run extract_holog to extract holography data from the input measurement file. As a return I expect a holography multiple measurement file as detailed in the documentation [here](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/extract_holog/index.html).  This is done for the following: VLA, ALMA, OTF, ngVLA
-2. As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data. As return I expect a holography mds object containing only the specified subset of data.
-3. As a user, I will run extract_holog and want to specify a subset of ddi values, using data from VLA/ALMA supported antennas with the intention of extracting a subset off the holography data. The output should contain a subset of data defined by the ddi values.
-4. As a user I will run extract_holog using the baseline average distance as a filter for the data from (VLA, ALMA, ...). Returned will be data based on only the baselines with this average distance, as a result.
-5. As a user I will run extract_holog using the nearest baseline average of data from (VLA, ALMA, ...). Returned will be data based on only the nearest baselines as a result.
-6. As a user I will run extract_holog for the data from (VLA, ALMA, ...) with the intent of **not** overwriting existing data. If data exists it will not be overwritten.
-7.  As a user I will run extract_holog for the data from (VLA, ALMA, ...) with the intent of overwriting existing data. If data exists it will be overwritten.
+
+1. As a user, I will sometimes specify the holography observation dictionary, which can be used to extract only a subset of the holography data. As return I expect a holography mds object containing only the specified subset of data.
+2. As a user, I will run extract_holog and want to specify a subset of ddi values, using data from VLA/ALMA supported antennas with the intention of extracting a subset off the holography data. The output should contain a subset of data defined by the ddi values.
+3. As a user I will run extract_holog using the baseline average distance as a filter for the data from (VLA, ALMA, ...). Returned will be data based on only the baselines with this average distance, as a result.
+4. As a user I will run extract_holog using the nearest baseline average of data from (VLA, ALMA, ...). Returned will be data based on only the nearest baselines as a result.
+5.  As a user I will run extract_holog for the data from (VLA, ALMA, ...) with the intent of overwriting existing data. If data exists it will be overwritten.
 
 **Test Cases**
 * `test_extract_holog_vla(ms_name='J1924-2914.ms.calibrated.split.SPW3', holog_obs_dict=None, ddi=None, baseline_average_distance=None, baseline_average_nearest=None, holog_name='output_holog_test.holog', data_column='CORRECTED_DATA', parallel=False, overwrite=False)`
