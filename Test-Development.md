@@ -111,16 +111,18 @@ overwritten.
 `panel(image_name, panel_name=None, cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=False)`
 ### User-stories
 1. As a user, I will run panel with a specified point_name and I will expect the file to be created on disk.
-2. As a user, I will run panel with a specified model to determine panel adjustments. I expect this model to be used and written into the meta data of the resulting .panel.zarr.
+2. As a user, I will run panel with a specified antenna id. I will expect the file to be created on disk containing panel data only from that antenna id.
 3. As a user, I will run panel with a specified ddi and I will expect the file to be created on disk containing panel data only from that ddi.
 4. As a user, I will run panel specifying overwrite=True and I will expect the file to be created on disk to be overwritten.
+5. As a user, I will run panel specifying overwrite=False and I will expect the file to be created on disk to be not overwritten.
 
 
 **Test Cases**
-* `test_panel(image_name, panel_name='test_panel_file.panel.zarr', cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=False)`
-* `test_panel(image_name, panel_name='test_panel_file.panel.zarr', cutoff=0.2, panel_model='mean', panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=False)`
-* `test_panel(image_name, panel_name='test_panel_file.panel.zarr', cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi='ddi_0', parallel=False, overwrite=False)`
-* `test_panel(image_name, panel_name='test_panel_file.panel.zarr', cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=True)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', parallel=False, overwrite=False)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', ant_id=['ea25'], parallel=False, overwrite=False)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', ddi=['ddi_0'], parallel=False, overwrite=False)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', parallel=False, overwrite=True)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', parallel=False, overwrite=False)`
 
 ## ~API: [aips_holog_to_astrohack](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html#astrohack.panel.aips_holog_to_astrohack)~
 ~`aips_holog_to_astrohack(amp_image, dev_image, telescope_name, holog_name, overwrite=False)`~
