@@ -63,21 +63,40 @@ overwrite=True,
 ## API: [holog](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/holog/index.html)
 `holog(holog_name, grid_size=None, cell_size=None, image_name=None, padding_factor=50, grid_interpolation_mode='linear', chan_average=True, chan_tolerance_factor=0.005, scan_average=True, ant_id=None, ddi=None, to_stokes=True, apply_mask=True, phase_fit=True, overwrite=False, parallel=False)`
 ### User-stories
-1. I will run holog to process extracted holography data from (VLA or ALMA) and return an astrohack image file. I expect the astrohack image file to be created on disk. The holog function should calculate the correct grid and cell size when compared to known values in the test file. The known values are provided by a test json file available via the the astrohack utility download function. 
+1. I will run holog to process extracted holography data from (VLA or ALMA) and return an astrohack image file. I expect the astrohack image file to be created on disk. 
+
+2. The holog function should calculate the correct grid and cell size when compared to known values in the test file. The known values are provided by a test json file available via the the astrohack utility download function. 
 
      `astrohack.gdown_utils.download(file='holog_numerical_verification.json')`
 
-2. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 100, which should affect the resolution of the resulting image. 
-3. I will run holog to process extracted holography data and will apply a mask. I expect a returned image to be nulled outside of the mask radius.
-4. I will run holog to process extracted holography data with a user specified cell_size. The resulting image will have the specified cell size.
+3. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 100, which should affect the resolution of the resulting image. 
 
+4. **I will run holog to process extracted holography data and will apply a mask. I expect a returned image to be nulled outside of the mask radius.**
 
+5. I will run holog to process extracted holography data with a user specified cell_size. The resulting image will have the specified cell size.
+
+6. I will run holog to process extracted holography data with a user specified antenna id. The resulting image will contain only the specified antenna id.
+
+7. I will run holog to process extracted holography data with a user specified data description id (ddi). The resulting image will contain only the specified ddi.
+
+8. I will run holog to process extracted holography data specifying the `chan_average` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+
+9. I will run holog to process extracted holography data specifying the `scan_average` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+
+10. I will run holog to process extracted holography data specifying the `grid_interpolation` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+
+11. I will run holog to process extracted holography data specifying the `chan_tolerance` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+
+12. I will run holog to process extracted holography data specifying the `to_stokes` option. I will confirm that option was propagated into the analysis by checking the file meta data and verify that the pol vector is equal to ['I', 'Q', 'U', 'V'].
+
+13. I will run holog to process extracted holography data specifying the `overwrite` option. I will confirm that image file has been 
+overwritten.
+
+14. I will run holog to process extracted holography data specifying the `overwrite` option as `False`. I will confirm that image file has **not** been overwritten.
 **Test Cases**
-* `test_holog(params for test user-story 1)`
-* `test_holog(params for test user-story 2)`
-* `test_holog(params for test user-story 2)`
-* `test_holog(params for test user-story 3)`
-
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', ddi=[0], overwrite=True, parallel=False)`
 
 ## API: [panel](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html)
 `panel(image_name, panel_name=None, cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=False)`
