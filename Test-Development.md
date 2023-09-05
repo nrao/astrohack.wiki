@@ -69,34 +69,43 @@ overwrite=True,
 
      `astrohack.gdown_utils.download(file='holog_numerical_verification.json')`
 
-3. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 100, which should affect the resolution of the resulting image. 
+3. I will run holog to process extracted holography data from (VLA, ALMA) and return an astrohack image file with a padding_factor of 50, which should affect the resolution of the resulting image. 
 
 4. **I will run holog to process extracted holography data and will apply a mask. I expect a returned image to be nulled outside of the mask radius.**
 
-5. I will run holog to process extracted holography data with a user specified cell_size. The resulting image will have the specified cell size.
+5. I will run holog to process extracted holography data with a user specified antenna id. The resulting image will contain only the specified antenna id.
 
-6. I will run holog to process extracted holography data with a user specified antenna id. The resulting image will contain only the specified antenna id.
+6. I will run holog to process extracted holography data with a user specified data description id (ddi). The resulting image will contain only the specified ddi.
 
-7. I will run holog to process extracted holography data with a user specified data description id (ddi). The resulting image will contain only the specified ddi.
+7. I will run holog to process extracted holography data specifying the `chan_average` option. I will confirm that option was propagated into the analysis by checking the file meta data.
 
-8. I will run holog to process extracted holography data specifying the `chan_average` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+8. I will run holog to process extracted holography data specifying the `scan_average` option. I will confirm that option was propagated into the analysis by checking the file meta data.
 
-9. I will run holog to process extracted holography data specifying the `scan_average` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+9. I will run holog to process extracted holography data specifying the `grid_interpolation` option. I will confirm that option was propagated into the analysis by checking the file meta data.
 
-10. I will run holog to process extracted holography data specifying the `grid_interpolation` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+10. I will run holog to process extracted holography data specifying the `chan_tolerance` option. I will confirm that option was propagated into the analysis by checking the file meta data.
 
-11. I will run holog to process extracted holography data specifying the `chan_tolerance` option. I will confirm that option was propagated into the analysis by checking the file meta data.
+11. I will run holog to process extracted holography data specifying the `to_stokes` option. I will confirm that option was propagated into the analysis by checking the file meta data and verify that the pol vector is equal to ['I', 'Q', 'U', 'V'].
 
-12. I will run holog to process extracted holography data specifying the `to_stokes` option. I will confirm that option was propagated into the analysis by checking the file meta data and verify that the pol vector is equal to ['I', 'Q', 'U', 'V'].
-
-13. I will run holog to process extracted holography data specifying the `overwrite` option. I will confirm that image file has been 
+12. I will run holog to process extracted holography data specifying the `overwrite` option. I will confirm that image file has been 
 overwritten.
 
-14. I will run holog to process extracted holography data specifying the `overwrite` option as `False`. I will confirm that image file has **not** been overwritten.
+13. I will run holog to process extracted holography data specifying the `overwrite` option as `False`. I will confirm that image file has **not** been overwritten.
 **Test Cases**
 * `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
 * `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', apply_mask=True, overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', antenna_id=['ea25'], overwrite=True, parallel=False)`
 * `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', ddi=[0], overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr',  chan_average=True, overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr',  scan_average=True, overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr',  grid_interpolation='nearest', overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr',  chan_tolerance=0.0049, overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr',  to_stokes=True, overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
+* `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=False, parallel=False)`
 
 ## API: [panel](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html)
 `panel(image_name, panel_name=None, cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=False)`
