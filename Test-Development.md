@@ -136,12 +136,38 @@ overwritten.
 
 
 **Test Cases**
-* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', ant_id=None, ddi=None, overwrite=False)`
-* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', ant_id='ea17', ddi=None, overwrite=False)`
-* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', ant_id=None, ddi=0, overwrite=False)`
-* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', ant_id=None, ddi=None, overwrite=True)`
-* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', ant_id=None, ddi=None, overwrite=False)`
+* `extract_locit(cal_table, locit_name='test_extract.locit.zarr')`
+* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', ant_id='ea17')`
+* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', ddi=0)`
+* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', overwrite=True)`
+* `extract_locit(cal_table, locit_name='test_extract.locit.zarr', overwrite=False)`
 
+
+## API: [locit](https://astrohack.readthedocs.io)
+`locit(locit_name, position_name=None, elevation_limit=10.0, polarization='both', fit_engine='linear algebra', fit_kterm=False, fit_slope=True, ant_id=None, ddi=None, combine_ddis=True, parallel=False, overwrite=False)`
+### User-stories
+1. As a user, I will run locit with a specified locit_name and I will expect the file to be created on disk.
+2. As a user, I will run locit with a specified antenna id. I will expect the file to be created on disk containing delays and position solutions only from that antenna id.
+3. As a user, I will run locit with a specified DDI. I will expect the file to be created on disk containing delays and position solutions only from that DDI.
+4. As a user, I will run locit specifying overwrite=True and I will expect the file to be created on disk to be overwritten.
+5. As a user, I will run locit specifying overwrite=False and I will expect the file to be created on disk to be not overwritten.
+6. As a user, I will run locit specifying elevation_limit=90 and I will expect locit to fail because there is no available data.
+7. As a user, I will run locit specifying polarization='R' and I will expect the file to be created on disk to contain only delays for the R polarization and position solutions derived only with the R polarization.
+8. As a user, I will run locit specifying fit_kterm=True and I will expect the file to be created on disk to contain a solution for the kterm.
+9. As a user, I will run locit specifying fit_slope=False and I will expect the file to be created on disk to contain no solution for the delay slope.
+10. As a user I will run locit specifying combine_ddis=False and I will expect the file to be created on disk to contain delays and position solutions for all DDIs.
+
+**Test Cases**
+* `locit(locit_name, position_name='test_position_file.position.zarr')`
+* `locit(locit_name, position_name='test_position_file.position.zarr', ant_id='ea17')`
+* `locit(locit_name, position_name='test_position_file.position.zarr', ddi=0)`
+* `locit(locit_name, position_name='test_position_file.position.zarr', overwrite=True)`
+* `locit(locit_name, position_name='test_position_file.position.zarr', overwrite=False)`
+* `locit(locit_name, position_name='test_position_file.position.zarr', elevation_limit=90.0)`
+* `locit(locit_name, position_name='test_position_file.position.zarr', polarization='R')`
+* `locit(locit_name, position_name='test_position_file.position.zarr', fit_kterm=True)`
+* `locit(locit_name, position_name='test_position_file.position.zarr', fit_slope=False)`
+* `locit(locit_name, position_name='test_position_file.position.zarr', combine_ddis=False)`
 
 ## ~API: [aips_holog_to_astrohack](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html#astrohack.panel.aips_holog_to_astrohack)~
 ~`aips_holog_to_astrohack(amp_image, dev_image, telescope_name, holog_name, overwrite=False)`~
