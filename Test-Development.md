@@ -115,6 +115,9 @@ overwritten.
 3. As a user, I will run panel with a specified ddi and I will expect the file to be created on disk containing panel data only from that ddi.
 4. As a user, I will run panel specifying overwrite=True and I will expect the file to be created on disk to be overwritten.
 5. As a user, I will run panel specifying overwrite=False and I will expect the file to be created on disk to be not overwritten.
+6. As a user, I will run panel specifying panel_margins=0.5 and I will expect panel to fail as there will be no data inside a panel
+7. As a user, I will run panel specifying cutoff=0 and I will expect panel to include all the data within the dish's inside most and outside most radii.
+8. As a user, I will run panel specifying panel_model='mean' and I will expect the overall RMS to be worse than with panel_model=None, default.
 
 
 **Test Cases**
@@ -123,6 +126,9 @@ overwritten.
 * `panel(image_name, panel_name='test_panel_file.panel.zarr', ddi=['ddi_0'], parallel=False, overwrite=False)`
 * `panel(image_name, panel_name='test_panel_file.panel.zarr', parallel=False, overwrite=True)`
 * `panel(image_name, panel_name='test_panel_file.panel.zarr', parallel=False, overwrite=False)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', panel_margins=0.5)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', cutoff=0)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', panel_model='mean')`
 
 
 ## API: [extract_locit](https://astrohack.readthedocs.io)
