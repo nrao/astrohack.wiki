@@ -108,7 +108,7 @@ overwritten.
 * `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=False, parallel=False)`
 
 ## API: [panel](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html)
-`panel(image_name, panel_name=None, cutoff=0.2, panel_model=None, panel_margins=0.2, ant_id=None, ddi=None, parallel=False, overwrite=False)`
+`panel(image_name, panel_name=None, clip_type='sigma', clip_level=3, panel_model=None, panel_margins=0.05, ant_id=None, ddi=None, parallel=False, overwrite=False)`
 ### User-stories
 1. As a user, I will run panel with a specified point_name and I will expect the file to be created on disk.
 2. As a user, I will run panel with a specified antenna id. I will expect the file to be created on disk containing panel data only from that antenna id.
@@ -116,8 +116,10 @@ overwritten.
 4. As a user, I will run panel specifying overwrite=True and I will expect the file to be created on disk to be overwritten.
 5. As a user, I will run panel specifying overwrite=False and I will expect the file to be created on disk to be not overwritten.
 6. As a user, I will run panel specifying panel_margins=0.5 and I will expect panel to fail as there will be no data inside a panel
-7. As a user, I will run panel specifying cutoff=0 and I will expect panel to include all the data within the dish's inside most and outside most radii.
-8. As a user, I will run panel specifying panel_model='mean' and I will expect the overall RMS to be worse than with panel_model=None, default.
+7. As a user, I will run panel specifying clip_type='absolute' and clip_level=0 and I will expect panel to include all the data within the dish's inside most and outside most radii.
+8. As a user, I will run panel specifying clip_type='sigma' with clip_level=2 and clip_level=3 and I expect that the mask will exclude more points with clip_level=3.
+9. As a user, I will run panel specifying clip_type='relative' with clip_level=1 and I expect that the mask will contain no points. 
+10. As a user, I will run panel specifying panel_model='mean' and I will expect the overall RMS to be worse than with panel_model=None, default.
 
 
 **Test Cases**
@@ -127,7 +129,9 @@ overwritten.
 * `panel(image_name, panel_name='test_panel_file.panel.zarr', parallel=False, overwrite=True)`
 * `panel(image_name, panel_name='test_panel_file.panel.zarr', parallel=False, overwrite=False)`
 * `panel(image_name, panel_name='test_panel_file.panel.zarr', panel_margins=0.5)`
-* `panel(image_name, panel_name='test_panel_file.panel.zarr', cutoff=0)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', clip_type='absolute', clip_level=0)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', clip_type='sigma', clip_level=2)`
+* `panel(image_name, panel_name='test_panel_file.panel.zarr', clip_type='relative', clip_level=1)`
 * `panel(image_name, panel_name='test_panel_file.panel.zarr', panel_model='mean')`
 
 
