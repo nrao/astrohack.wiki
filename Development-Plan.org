@@ -5,16 +5,47 @@
 #+OPTIONS:   toc:2
 
 * Overview
+This document tracks the major development challenges foreseen for astrohack.
 
 * ALMA Support
+
+Due to the high frequency of ALMA receivers (> 70 GHz) it is hard to
+find strong enough sources in the sky for high precision astronomical
+holography. Hence panel adjustments are limited to using Near field
+holography using a transmitter on site. Astronomical holography is
+still performed at ALMA but its usage is limited to finding dish
+deformation with elevation and similar lower resolution measurements.
+
 ** Near Field Holography
-*** Why?
-*** How?
+
+There are two main challenges foreseen in tackling ALMA near Field
+holography, taking into account the near field effects caused by the
+proximity of the transmitter and the fact that the asdm file produced
+by ALMA near field holography is non standard.
+
+*** Reading the ALMA Near Field ASDM
+
+The Near Field ASDM does not contain a main table making a simple call
+to importasdm in CASA impossible. Work on how to read this
+non-standard ASDM is ongoing.
+
+*** Near Field effects
+
+The proximity of the transmitter implies in non-plane parallel
+wavefronts at the antennas which modifies the antenna beam pattern.
+These effects are well understood and it is possible to correct for
+them. The modelling and correction of these effects will be done in
+/astrohack.holog/.
+
 ** Far Field Holography
-*** Why?
-*** How?
+
+ALMA far field holography data contains only 3 antennas which breaks
+the regular calibration schemes. Efforts on how to properly calibrate
+this kind of data is ongoing.
 
 * NGVLA Support
+
+
 ** New optical design
 *** Impact
 *** Solution
@@ -22,3 +53,7 @@
 ** New type of panel layout
 *** Impact
 *** Solution
+
+
+* VLA Support
+** OTF Holography
