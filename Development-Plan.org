@@ -1,4 +1,4 @@
-#+TITLE:     Astrohack Development plan
+# #+TITLE:     Astrohack Development plan
 #+AUTHOR:    Victor de Souza Magalhaes
 #+LANGUAGE:  en
 #+OPTIONS:   H:3
@@ -6,6 +6,34 @@
 
 * Overview
 This document tracks the major development challenges foreseen for astrohack.
+
+| Telescope | Challenge             | Status        | Collaborators |
+|-----------+-----------------------+---------------+---------------|
+| VLA       | Pointed Holography    | Validated     | PB            |
+|           | OTF Holography        | in Validation | PB            |
+|           | Antenna positions     | Verified      | GM            |
+|-----------+-----------------------+---------------+---------------|
+| ALMA      | Near Field Holography | Not started   | JM            |
+|           | Far Field Holography  | ongoing       | PJ            |
+|-----------+-----------------------+---------------+---------------|
+| NGVLA     | Optical Design        | Not started   |               |
+|           | Panel layout          | Started       |               |
+
+* VLA Support
+
+** Pointed Holography
+Regular VLA holographies are well supported being valided against AIPS
+with very similar results.
+
+** On-the-Fly Holography
+VLA's OTF holography mode is currently being tested and validated
+concurrently with AIPS and astrohack.
+
+** Antenna position corrections (/astrohack.locit/)
+
+The antenna position correction determination piece of astrohack,
+locit, has been tested agains AIPS attaining a very similar result and
+its validation shall start soon.
 
 * ALMA Support
 
@@ -21,7 +49,9 @@ deformation with elevation and similar lower resolution measurements.
 There are two main challenges foreseen in tackling ALMA near Field
 holography, taking into account the near field effects caused by the
 proximity of the transmitter and the fact that the asdm file produced
-by ALMA near field holography is non standard.
+by ALMA near field holography is non standard. ALMA near field
+holography is really important as it will enable us to validate panel
+adjustments with 5 points.
 
 *** Reading the ALMA Near Field ASDM
 
@@ -45,15 +75,46 @@ this kind of data is ongoing.
 
 * NGVLA Support
 
+NGVLA Support will add several new challenges to astrohack that can't
+be completely foreseen as of now, However, two challenges are already
+foreseen, the impacts of the new optical design and the new type of
+panel arrangement on the antenna surface.
 
 ** New optical design
-*** Impact
-*** Solution
+
+The new optical design will introduce several new challenges, the most
+impactful are probably how to disentangle the effects of the secondary
+mirror from the primary mirror, and the phase effects caused by the
+gregorian optics.
+
+*** Secondary mirror effects
+
+Contrary to the VLA the NGVLA design includes a segmented secondary
+mirror with adjustable panels. It still remains unclear if we will be
+able to distinguish the surface deviations from the secondary from the
+those of the primary mirror as they will probably appear superimposed over
+each other on the aperture image.
+
+*** Phase effects
+
+The phase of the aperture images usually present small phase effects
+that need to be corrected before surface deviations can be estimated.
+These effects are caused by small optical misalignments, such as the
+mirrors being slightly off axis from each other or the source being
+slightly out of focus.
+
+Currently all the telescopes supported by astrohack have cassegrain
+optics, which simplifies these corrections. The offset gregorian
+design will present a challenge as similar misalignments will present
+themselves differently.
 
 ** New type of panel layout
-*** Impact
-*** Solution
+
+All the currently supported telescopes have panels that are arranged
+in rings around the center of the primary mirror. This symmetry has
+allowed us to implement optimizations on the assignment of pixels to
+panels that will no longer be valid for the NGVLA.
+The NGVLA panels will be approximately rectangular and arranged on a
+grid, requiring a new strategy on how to assign pixels to panels.
 
 
-* VLA Support
-** OTF Holography
