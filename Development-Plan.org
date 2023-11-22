@@ -17,7 +17,8 @@ This document tracks the major development challenges foreseen for astrohack.
 |           | Far Field Holography  | ongoing       | PJ            |
 |-----------+-----------------------+---------------+---------------|
 | NGVLA     | Optical Design        | Not started   |               |
-|           | Panel layout          | Started       |               |
+|           | Panel layout          | Started       | JM            |
+
 
 * VLA Support
 
