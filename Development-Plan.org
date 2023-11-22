@@ -1,0 +1,24 @@
+#+TITLE:     Astrohack Development plan
+#+AUTHOR:    Victor de Souza Magalhaes
+#+LANGUAGE:  en
+#+OPTIONS:   H:3
+#+OPTIONS:   toc:2
+
+* Overview
+
+* ALMA Support
+** Near Field Holography
+*** Why?
+*** How?
+** Far Field Holography
+*** Why?
+*** How?
+
+* NGVLA Support
+** New optical design
+*** Impact
+*** Solution
+
+** New type of panel layout
+*** Impact
+*** Solution

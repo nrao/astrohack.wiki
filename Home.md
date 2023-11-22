@@ -9,3 +9,7 @@
 *  [AstroHack 12 April 2023 Summary Presentation (Demo Release)](https://docs.google.com/presentation/d/10ODqpCTO7oBbGI8M1JWLeL3-K-FZ7AB-paqEKkBTNmU/edit?usp=sharing)
 *  [VLA Validation Planning](https://docs.google.com/document/d/1HGugRYzL8A7Ad5IwM8liLLfh7KkC0fAhVUsRpfSmTdA/edit?usp=sharing)
 *  [AstroHack Paper Draft](https://www.overleaf.com/4595446558vgnskfxzfyvr)
+
+## Development plan
+
+* [Astrohack Development Plan](https://github.com/casangi/astrohack/wiki/Development-Plan)
