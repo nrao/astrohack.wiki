@@ -1,0 +1,61 @@
+#+DATE: Nov 27th 2023
+
+
+* Participants
+- Joshua Hoskins
+- Jan-Willem Steeb
+- Urvashi Rao
+- SriKrishna Sekhar
+- Pedro Beaklini
+- Victor de Souza
+- Josh Marvil
+
+* Bonus Krishna on Zernike
+Idea is to add a new function to astrohack to fit zernike polynomials
+to holog results.
+
+
+* Development
+** Victor
+*** TODO Development Plan
+- Cross check against milestones
+- pointed holo not 100% validated
+*** Agendas to wiki
+*** Release Script
+*** OTF 47 bug exploration and LM plots
+- LM plots could be merged with diagnostics
+
+** Josh H.
+*** Client logger and Parameter checking
+- porting main functions to new mechanism
+- https://odysseus.jetbrains.space/oauth/auth/invite/c55317426509d87ac6f3fb9607ee2702
+*** Fixed a bug on holog_mds.select
+*** TODO New option to extract_pointing
+- Drop Antenna
+- Record length 
+
+** Jan-Willem
+*** ALMA Near field ASDM
+- Idea is to work on this with Paul demorest's ASDM reader
+*** Calibration of ALMA far field
+- This Will probably be passed on to VSM or JH
+
+* Validation
+
+** Pedro
+*** How astrohack handles flagged data?
+It applies the flags when averaging the baselines.
+*** Why are aperture amplitudes different AIPS and Astrohack?
+Probably related to the normalization of the beams before FFT. Pedro
+will check the values of the AIPS beam images.
+
+** Josh M.
+*** Locit
+Josh M. Will contact Amy from VLA operations to discuss when a
+demonstration could be held. He will also contact Vivek to try to
+arrange for a test where wrong antenna positions are inserted at the
+correlator.
+
+* Next Meeting
+December 11th 2023
+
