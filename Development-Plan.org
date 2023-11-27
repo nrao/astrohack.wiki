@@ -9,7 +9,7 @@ This document tracks the major development challenges foreseen for astrohack.
 
 | Telescope | Challenge             | Status        | Collaborators |
 |-----------+-----------------------+---------------+---------------|
-| VLA       | Pointed Holography    | Validated     | PB            |
+| VLA       | Pointed Holography    | in Validation | PB            |
 |           | OTF Holography        | in Validation | PB            |
 |           | Antenna positions     | Verified      | GM            |
 |-----------+-----------------------+---------------+---------------|
