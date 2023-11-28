@@ -1,12 +1,18 @@
+## Locally
+1. Go to the local installation of astrohack.
+2. Checkout the main branch.
+3. Run the release script choosing the apropriate version bumping, minor (default), major or revision.
+4. Push the changes to github if this was not done by the release script
+
+
 ## Github
 
-1. Update the [project,toml](https://github.com/casangi/astrohack/blob/main/pyproject.toml) file in github and set the version number to the new value.
-2. Create a new release from the astroHACK front page.
+1. Create a new release from the astroHACK front page.
 ![](https://github.com/casangi/astrohack/assets/2530451/63243b04-b23d-4576-bf7e-c633a3610263)
-3. In "Choose a tag" enter a new release number of the form v#.#.# 
-4. Add the exact same version number to the "Release Title".
-5. Check the "Set as a pre-release" box at the bottom, beneath the attachments prompt.
-6. Publish release.
+2. Choose the latest tag (the one with the recently bumped version number).
+3. Add the exact same version number to the "Release Title".
+4. Check the "Set as a pre-release" box at the bottom, beneath the attachments prompt.
+5. Publish release.
 ![release_screen_box](https://github.com/casangi/astrohack/assets/2530451/ce25c07b-8a01-4561-adb5-0b6fe3467f9a)
 
 ## Readthedocs
