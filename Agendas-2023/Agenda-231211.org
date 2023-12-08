@@ -1,0 +1,35 @@
+#+DATE: Dec 11th 2023
+
+
+* Participants
+
+* Development
+** Victor
+*** DONE Ported plotting functions to new parameter checking API
+*** DONE Polarization state selection in panel
+*** DONE Improve summaries
+*** DONE Change default readthedocs version to stable
+*** DONE Remove dependance on pkg_resources
+
+** Josh H.
+*** DONE New API for parameter checking (auror)
+*** DONE New logger module (skriba)
+*** DONE Ported main functions to new parameter checking API
+
+** Jan-Willem
+*** TODO ALMA Near field ASDM
+*** TODO Calibration of ALMA far field
+
+* Validation
+
+** Pedro
+*** TODO Why are aperture amplitudes different AIPS and Astrohack?
+was this checked?
+
+** Josh M.
+*** DONE Locit validation call
+*** TODO Locit demo date?
+
+* Next Meeting
+
+
