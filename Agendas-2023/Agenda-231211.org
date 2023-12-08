@@ -4,7 +4,9 @@
 * Participants
 
 * Development
+
 ** Victor
+*** DONE Astrohack 0.4.0!
 *** DONE Ported plotting functions to new parameter checking API
 *** DONE Polarization state selection in panel
 *** DONE Improve summaries
