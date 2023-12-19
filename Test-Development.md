@@ -107,6 +107,25 @@ overwritten.
 * `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=True, parallel=False)`
 * `holog(holog_name='data/ea25_cal_small_after_fixed.split.holog.zarr', image_name='data/ea25_cal_small_after_fixed.split.image.zarr', overwrite=False, parallel=False)`
 
+## API: [panel](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/combine/index.html)
+`combine(image_name, combine_name=None, ant='all', ddi='all', weighted=False, parallel=False, overwrite=False)`
+### User-stories
+1. As a user, I will run combine and I will expect to get an image mds with a single DDI per antenna.
+2. As a user, I will run combine with a specified combine_name and I will expect the file to be created on disk with that name.
+3. As a user, I will run combine with a specified antenna id, I will expect the file to be created on disk to contain data from only that antenna id.
+4. As a user, I will run combine with a single specified DDI, I will expect the new file to have a single DDI that is a copy of the selected input DDI.
+5. As a user, I will run combine with weighted=True, I will expect the output image to have different properties from when combine is called with weighted=False.
+6. As a user, I will run combine specifying overwrite=True and I will expect the file to be created on disk to be overwritten.
+
+**Test Cases**
+* `combine(image_name)`
+* `combine(image_name, combine_name='test_combine.combine.zarr')`
+* `combine(image_name, combine_name='test_combine.combine.zarr', ant='ea25')`
+* `combine(image_name, combine_name='test_combine.combine.zarr', ant='ea25', ddi=1)`
+* `combine(image_name, combine_name='test_combine.combine.zarr', ant='ea25', weighted=True)`
+* `combine(image_name, combine_name='test_combine.combine.zarr', ant='ea25', ddi'all', overwrite=True)`
+
+
 ## API: [panel](https://astrohack.readthedocs.io/en/latest/_api/autoapi/astrohack/panel/index.html)
 `panel(image_name, panel_name=None, clip_type='sigma', clip_level=3, panel_model=None, panel_margins=0.05, ant_id=None, ddi=None, parallel=False, overwrite=False)`
 ### User-stories
