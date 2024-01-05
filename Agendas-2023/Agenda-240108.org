@@ -1,0 +1,94 @@
+#+DATE: Jan 08th 2024
+
+
+* TODO Participants
+
+* TODO Announcements
+- google calendar bug, JM can you delete the alternate astrohack entry
+
+
+* TODO Development
+
+** TODO Jan-Willem
+
+*** Todo:
+- ALMA Near field ASDM
+  - SDM is far from standard
+  - A last astempt will be made
+
+** TODO Josh H.
+
+*** TODO on going:
+- Dropping antennas in extract_pointing
+- Logger evolution
+
+*** TODO Todo:
+- Auror and Skriba to CNGI github
+
+    
+** Victor
+*** TODO Bring to discussion
+**** TODO Pointing matching extract_holog, how is it done closest time? 
+- perfect for pointed, crap for OTF
+- pointing interpolation to the time of the midle of the integration
+  is the most scientifically correct imo
+
+*** TODO Done:
+- Astrohack is now 0.4.2
+- Panel polarization selection using xarray tools
+- Cleanup of git branches and issues
+- Tool for comparing FITS images
+- Correction of some issues regarding WCS header words and array order
+  of exported FITS
+- Minor improvements to documentation
+  - Improved docsstrings for combine
+  - Google colab notebooks now fetch the latest tag notebooks (manual
+    update or using the release script)
+  - Some renaming in locit tutorial for clarification.
+- Telcal meeting
+  - Positive
+  - Justo has proposed that he works on getting the asdm readers to
+    read near field data.
+
+
+*** TODO On going:
+- ALMA far field calibration
+  - Importasdm fails, ask for JWS help
+- Simulator study
+  - Able to do Simple beam models to which we know the analytical response.
+  - Create the toy beam models with Added noise.
+  - Simulate pointing error.
+  - Change pointing cadence to test OTF smearing
+
+*** Todo: 
+- Calibrate ALMA far-field data
+- Makems community example
+- Make a simple simulation script
+- Add other beam models to script
+- uvhol <-> .holog.zarr
+  - The .holog.zarr is slitghly richer but most of the info is shared so
+    a filler is possible
+  - Do we want it?
+
+* Validation
+
+** Pedro
+*** Todo:
+- Why are aperture amplitudes different AIPS and Astrohack?
+
+*** Done:
+
+** Josh M.
+*** Todo:
+
+*** Done:
+
+
+
+** Locit demo date?
+- Mid to late January
+
+* Next Meeting
+January 22th 2024 14:00 MT
+
+
