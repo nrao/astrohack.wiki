@@ -1,39 +1,47 @@
 #+DATE: Jan 08th 2024
 
 
-* TODO Participants
+* Participants
+- Jan-Willem Steeb
+- Pedro Beaklini
+- Joshua Hoskins
+- Josh Marvil
+- Urvashi Rao Venkata
+- Victor de Souza Magalhaes
 
-* TODO Announcements
-- google calendar bug, JM can you delete the alternate astrohack entry
+* Announcements
+- google calendar bug, please delete the alternate astrohack entry
 
 
-* TODO Development
+* Development
 
-** TODO Jan-Willem
+** Josh H.
+
+*** Done:
+- stabilized logger
+- Logging notebook example
+- Rich text output in screen, poor in file
+- Dropping antennas in extract_pointing
+
+*** on going:
+- Logger development
+- Work on the client
 
 *** Todo:
-- ALMA Near field ASDM
-  - SDM is far from standard
-  - A last astempt will be made
-
-** TODO Josh H.
-
-*** TODO on going:
-- Dropping antennas in extract_pointing
-- Logger evolution
-
-*** TODO Todo:
-- Auror and Skriba to CNGI github
+- Auror and Skriba to graph VIPER
 
     
 ** Victor
-*** TODO Bring to discussion
-**** TODO Pointing matching extract_holog, how is it done closest time? 
-- perfect for pointed, crap for OTF
+*** Brought to discussion
+**** Pointing matching extract_holog, how is it done closest time? 
+- perfect for pointed, might not work for OTF if samplings do not
+  match
 - pointing interpolation to the time of the midle of the integration
-  is the most scientifically correct imo
+  is the most scientifically correct.
+- Investigation will rely on a uvhol <-> .holog.zarr tool
 
-*** TODO Done:
+
+*** Done:
 - Astrohack is now 0.4.2
 - Panel polarization selection using xarray tools
 - Cleanup of git branches and issues
@@ -51,7 +59,7 @@
     read near field data.
 
 
-*** TODO On going:
+*** On going:
 - ALMA far field calibration
   - Importasdm fails, ask for JWS help
 - Simulator study
@@ -61,10 +69,9 @@
   - Change pointing cadence to test OTF smearing
 
 *** Todo: 
+- Usage of the pointing table
+- Update from justo
 - Calibrate ALMA far-field data
-- Makems community example
-- Make a simple simulation script
-- Add other beam models to script
 - uvhol <-> .holog.zarr
   - The .holog.zarr is slitghly richer but most of the info is shared so
     a filler is possible
@@ -74,19 +81,10 @@
 
 ** Pedro
 *** Todo:
-- Why are aperture amplitudes different AIPS and Astrohack?
-
-*** Done:
-
-** Josh M.
-*** Todo:
-
-*** Done:
-
-
+- Lay ground work to obtain an OTF holo with known panel displacements
 
 ** Locit demo date?
-- Mid to late January
+- Late January or mid march
 
 * Next Meeting
 January 22th 2024 14:00 MT
