@@ -7,9 +7,17 @@
 * Overview
 This document tracks the major development challenges foreseen for astrohack.
 
-| Milestone                    | Status | Collaborators |
-|------------------------------+--------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]                  |        |               |
+| Milestone     | Challenge             | Status        | Collaborators |
+|---------------+-----------------------+---------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]   | [[:vla:pointed:][Pointed Holography]]    | in Validation | PB            |
+|               | OTF Holography        | in Validation | PB            |
+|               | Antenna positions     | Verified      | GM            |
+|---------------+-----------------------+---------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/3][ALMA Support]]  | Near Field Holography | ongoing       | JM, JAGV      |
+|               | Far Field Holography  | ongoing       | JM, PJ        |
+|---------------+-----------------------+---------------+---------------|
+| ngVLA Support |                       |               |               |
+
 | ALMA Support                 |        |               |
 | ngVLA Support                |        |               |
 | Aperture illumination models |        |               |
@@ -36,7 +44,7 @@ This document tracks the major development challenges foreseen for astrohack.
 
 * VLA Support
 
-** Pointed Holography
+** Pointed Holography :vla:pointed:
 Regular VLA holographies are well supported being valided against AIPS
 with very similar results.
 
