@@ -9,7 +9,7 @@ This document tracks the major development challenges foreseen for astrohack.
 
 | Milestone     | Challenge             | Status        | Collaborators |
 |---------------+-----------------------+---------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]   | [[:vla:pointed:][Pointed Holography]]    | in Validation | PB            |
+| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]   | [[Pointed Holography][Pointed Holography]]    | in Validation | PB            |
 |               | OTF Holography        | in Validation | PB            |
 |               | Antenna positions     | Verified      | GM            |
 |---------------+-----------------------+---------------+---------------|
