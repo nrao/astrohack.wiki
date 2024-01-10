@@ -7,6 +7,20 @@
 * Overview
 This document tracks the major development challenges foreseen for astrohack.
 
+| Milestone                    | Status | Collaborators |
+|------------------------------+--------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]                  |        |               |
+| ALMA Support                 |        |               |
+| ngVLA Support                |        |               |
+| Aperture illumination models |        |               |
+| Other Telescopes             |        |               |
+| Single Dish Support          |        |               |
+| Benchmark tests              |        |               |
+| Demo Release                 |        |               |
+| API Development              |        |               |
+| Continuoues Integration      |        |               |
+
+
 | Telescope | Challenge             | Status        | Collaborators |
 |-----------+-----------------------+---------------+---------------|
 | VLA       | Pointed Holography    | in Validation | PB            |
