@@ -38,18 +38,22 @@ This document tracks the major development challenges foreseen for astrohack.
 * VLA Support
 
 ** Pointed Holography
-Regular VLA holographies are well supported being valided against AIPS
-with very similar results.
+Regular VLA holographies are well supported in astrohack.  They are
+currently being validated by VLA operations.  A comparison against
+AIPS results in very similar results (>90% agreement).
 
 ** On-the-Fly Holography
-VLA's OTF holography mode is currently being tested and validated
-concurrently with AIPS and astrohack.
+VLA's OTF holography mode is currently being tested and validated by
+VLA operations.  This mode is very recent (second half of 2023) and
+even it's observation scripts are under validation. The data produced
+in this mode is being reduced in both AIPS and astrohack to test the
+feasibility of this holographic mode. Data rates seem to be important.
 
 ** Antenna position corrections (/astrohack.locit/)
 
 The antenna position correction determination piece of astrohack,
-locit, has been tested agains AIPS attaining a very similar result and
-its validation shall start soon.
+locit, has been tested agains AIPS attaining very similar results and
+its validation is slated to start in the first quarter of 2024.
 
 * ALMA Support
 
@@ -58,7 +62,7 @@ find strong enough sources in the sky for high precision astronomical
 holography. Hence panel adjustments are limited to using Near field
 holography using a transmitter on site. Astronomical holography is
 still performed at ALMA but its usage is limited to finding dish
-deformation with elevation and similar lower resolution measurements.
+deformations with elevation and similar lower resolution measurements.
 
 ** Near Field Holography
 
@@ -73,7 +77,9 @@ adjustments with 5 points.
 
 The Near Field ASDM does not contain a main table making a simple call
 to importasdm in CASA impossible. Work on how to read this
-non-standard ASDM is ongoing.
+non-standard ASDM is ongoing, We have contacted ALMA operations and
+they have also displayed interest in being able to read this
+non-standard ASDMs.
 
 *** Near Field effects
 
@@ -83,6 +89,12 @@ These effects are well understood and it is possible to correct for
 them. The modelling and correction of these effects will be done in
 /astrohack.holog/.
 
+*** Panel adjustments with 5 screws
+
+This point might actually not be relevant as the degrees of freedom of
+the panel fitting algorithms are actually independent of the number of
+adjusters on a panel. 
+
 ** Far Field Holography
 
 ALMA far field holography data contains only 3 antennas which breaks
@@ -91,7 +103,7 @@ this kind of data is ongoing.
 
 * ngVLA Support
 
-NGVLA Support will add several new challenges to astrohack that can't
+ngVLA Support will add several new challenges to astrohack that can't
 be completely foreseen as of now, However, two challenges are already
 foreseen, the impacts of the new optical design and the new type of
 panel arrangement on the antenna surface.
@@ -105,7 +117,7 @@ gregorian optics.
 
 *** Secondary mirror effects
 
-Contrary to the VLA the NGVLA design includes a segmented secondary
+Contrary to the VLA the ngVLA design includes a segmented secondary
 mirror with adjustable panels. It still remains unclear if we will be
 able to distinguish the surface deviations from the secondary from the
 those of the primary mirror as they will probably appear superimposed over
