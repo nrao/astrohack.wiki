@@ -52,7 +52,7 @@ feasibility of this holographic mode. Data rates seem to be important.
 ** Antenna position corrections (/astrohack.locit/)
 
 The antenna position correction determination piece of astrohack,
-locit, has been tested agains AIPS attaining very similar results and
+locit, has been tested against AIPS attaining very similar results and
 its validation is slated to start in the first quarter of 2024.
 
 * ALMA Support
@@ -86,7 +86,7 @@ non-standard ASDMs.
 The proximity of the transmitter implies in non-plane parallel
 wavefronts at the antennas which modifies the antenna beam pattern.
 These effects are well understood and it is possible to correct for
-them. The modelling and correction of these effects will be done in
+them. The modeling and correction of these effects will be done in
 /astrohack.holog/.
 
 *** Panel adjustments with 5 screws
@@ -113,7 +113,7 @@ panel arrangement on the antenna surface.
 The new optical design will introduce several new challenges, the most
 impactful are probably how to disentangle the effects of the secondary
 mirror from the primary mirror, and the phase effects caused by the
-gregorian optics.
+Gregorian optics.
 
 *** Secondary mirror effects
 
@@ -132,7 +132,7 @@ mirrors being slightly off axis from each other or the source being
 slightly out of focus.
 
 Currently all the telescopes supported by astrohack have cassegrain
-optics, which simplifies these corrections. The offset gregorian
+optics, which simplifies these corrections. The offset Gregorian
 design will present a challenge as similar misalignments will present
 themselves differently.
 
@@ -178,18 +178,18 @@ The design of the API was mostly based on the AIPS implementation, in
 which the holography is divided in 3 tasks: UVHOL, HOLOG and PANEL.
 - UVHOL: This task extracts the holography information from the raw
   visibilities and stores it for later use, in ASCII file, in
-  astrohack this is acomplished by 2 functions:
+  astrohack this is accomplished by 2 functions:
   - extract_pointing: Extract the pointing information from the MS
   - extract_holog: Extract the visibilities from the MS and then match
     them to the pointing information.
 - HOLOG: This task takes the ASCII file with the holography
-  information grids the visibilities and then fourier transforms them
-  to get the apertures, In astrohack this is acomplished by 1
+  information grids the visibilities and then Fourier transforms them
+  to get the apertures, In astrohack this is accomplished by 1
   function: holog.
 - PANEL: This task splits the aperture phase into the panels that
-  compose the antenna surface and then fits each panel individualy to
-  sugest adjustments to the screws in each panel to improve the
-  antenna surface, in astrohack this is acomplished by the pane
+  compose the antenna surface and then fits each panel individually to
+  suggest adjustments to the screws in each panel to improve the
+  antenna surface, in astrohack this is accomplished by the pane
   function.
 
 Each of the astrohack functions returns an object that is a mirror of
@@ -201,7 +201,7 @@ derived products such as plots and screw adjustments.
 ** Test pipeline on github
 The test pipeline was put in place in the second half of 2023 and is
 based on the github Continuous integration API. The tests are run on
-linux and Mac with 4 python versions: 3.8, 3.9, 3.10 and 3.11.  Tests
+Linux and Mac with 4 python versions: 3.8, 3.9, 3.10 and 3.11.  Tests
 are automatically triggered at the creation of a pull request or a
 push to the main branch.
 
