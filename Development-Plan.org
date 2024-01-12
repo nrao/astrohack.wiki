@@ -7,33 +7,33 @@
 * Overview
 This document tracks the major development challenges foreseen for astrohack.
 
-|------------------+---------------------------+--------------------------+---------------|
-| Milestone        | Challenge                 | Status                   | Collaborators |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]      | [[https://github.com/casangi/astrohack/wiki/Development-Plan#pointed-holography][Pointed Holography]]        | in Validation            | PB            |
-|                  | [[https://github.com/casangi/astrohack/wiki/Development-Plan#on-the-fly-holography][OTF Holography]]            | in Validation            | PB            |
-|                  | [[https://github.com/casangi/astrohack/wiki/Development-Plan#antenna-position-corrections-astrohacklocit][Antenna positions]]         | Validation to start soon | GM, PB        |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/3][ALMA Support]]     | [[https://github.com/casangi/astrohack/wiki/Development-Plan#near-field-holography][Near Field Holography]]     | ongoing                  | JM, JAGV      |
-|                  | [[https://github.com/casangi/astrohack/wiki/Development-Plan#far-field-holography][Far Field Holography]]      | ongoing                  | JM, PJ        |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/4][ngVLA Support]]    | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-optical-design][Optical Design]]            | Not started              |               |
-|                  | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]              | Started                  | JM            |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/5][Aperture Models]]  |                           | Not Started              | SkK           |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/7][Other Telescopes]] | [[https://github.com/casangi/astrohack/wiki/Development-Plan#different-antenna-designs][Different Antenna designs]] | Not Started              |               |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/6][Single Dish]]      |                           | Not Started              |               |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/1][Demo Release]]     | [[https://github.com/casangi/astrohack/wiki/Development-Plan#initial-code-sprint][Initial code sprint]]       | Completed                | URV           |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/8][API Development]]  | [[https://github.com/casangi/astrohack/wiki/Development-Plan#api-design][API Design]]                | Completed                | URV           |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/10][CI and Tests]]     | [[https://github.com/casangi/astrohack/wiki/Development-Plan#test-pipeline-on-github][Setting up test pipeline]]  | Completed                | SC, NS, AW    |
-|------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/9][Benchmarking]]     |                           | Uncertain                | AM            |
-|------------------+---------------------------+--------------------------+---------------|
+|------------------------+---------------------------+--------------------------+---------------|
+| Milestone              | Challenge                 | Status                   | Collaborators |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]            | [[https://github.com/casangi/astrohack/wiki/Development-Plan#pointed-holography][Pointed Holography]]        | in Validation            | PB            |
+|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#on-the-fly-holography][OTF Holography]]            | in Validation            | PB            |
+|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#antenna-position-corrections-astrohacklocit][Antenna positions]]         | Validation to start soon | GM, PB        |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/3][ALMA Support]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#near-field-holography][Near Field Holography]]     | ongoing                  | JM, JAGV      |
+|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#far-field-holography][Far Field Holography]]      | ongoing                  | JM, PJ        |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/4][ngVLA Support]]          | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-optical-design][Optical Design]]            | Not started              |               |
+| (Ant. Proto. Feb 2025) | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]              | Started                  | JM            |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/5][Aperture Models]]        |                           | Not Started              | SkK           |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/7][Other Telescopes]]       | [[https://github.com/casangi/astrohack/wiki/Development-Plan#different-antenna-designs][Different Antenna designs]] | Not Started              |               |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/6][Single Dish]]            |                           | Not Started              |               |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/1][Demo Release]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#initial-code-sprint][Initial code sprint]]       | Completed February 2023  | URV           |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/8][API Development]]        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#api-design][API Design]]                | Completed April 2023     | URV           |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/10][CI and Tests]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#test-pipeline-on-github][Setting up test pipeline]]  | Completed October 2023   | SC, NS, AW    |
+|------------------------+---------------------------+--------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/9][Benchmarking]]           |                           | Uncertain                | AM            |
+|------------------------+---------------------------+--------------------------+---------------|
 
 * VLA Support
 
