@@ -147,19 +147,65 @@ grid, requiring a new strategy on how to assign pixels to panels.
 
 
 * Aperture Models
-
+The creation of aperture models for the telescopes in intended to help
+in advanced imaging techniques.  The expected route here is that we
+will be able to add some code already written by SkK to fit Zernicke
+Polynomials to apertures produced by /astrohack.holog/.
 * Support for other telescopes
 ** Different Antenna designs
+Antennas with complicated optical designs and panel arrangements might
+difficult to support.  However a few, such as Meerkat, and GBT have
+optical designs very similar to ngVLA and this might simplify the
+process of incorporating these observatories.
 
 * Single dish Support
+We would like to be able to support single dish antennas to be able to
+perform holographies of the far flung ngVLA antennas, but also other
+observatories, such as the VLBA in the shorter term.
 
 * Demo release
+Astrohack's first demo release was published on April 2023 and
+presented at DSOC.
+
 ** Initial code Sprint
+The initial code sprint consisted in a concentrated effort by JH, JWS
+and VSM where they sat down in CV for two weeks in February 2023 to
+get a deliverable mostly ready for the demo release in April.
 
 * API Development
 ** API Design
+The design of the API was mostly based on the AIPS implementation, in
+which the holography is divided in 3 tasks: UVHOL, HOLOG and PANEL.
+- UVHOL: This task extracts the holography information from the raw
+  visibilities and stores it for later use, in ASCII file, in
+  astrohack this is acomplished by 2 functions:
+  - extract_pointing: Extract the pointing information from the MS
+  - extract_holog: Extract the visibilities from the MS and then match
+    them to the pointing information.
+- HOLOG: This task takes the ASCII file with the holography
+  information grids the visibilities and then fourier transforms them
+  to get the apertures, In astrohack this is acomplished by 1
+  function: holog.
+- PANEL: This task splits the aperture phase into the panels that
+  compose the antenna surface and then fits each panel individualy to
+  sugest adjustments to the screws in each panel to improve the
+  antenna surface, in astrohack this is acomplished by the pane
+  function.
+
+Each of the astrohack functions returns an object that is a mirror of
+the data on disk. These objects can then be called to produced desired
+derived products such as plots and screw adjustments.
+
+
 * CI and Tests
 ** Test pipeline on github
+The test pipeline was put in place in the second half of 2023 and is
+based on the github Continuous integration API. The tests are run on
+linux and Mac with 4 python versions: 3.8, 3.9, 3.10 and 3.11.  Tests
+are automatically triggered at the creation of a pull request or a
+push to the main branch.
+
 * Benchmarking
 
-
+AM created a basic framework of benchmarking tests, however these have
+not (as of yet) been fully implemented.
