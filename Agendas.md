@@ -1,4 +1,5 @@
 # 2024
+- [January 22](./Agenda-240122)
 - [January 8](./Agenda-240108)
 
 # 2023
