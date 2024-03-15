@@ -1,0 +1,64 @@
+#+DATE: Mar 18th 2024
+
+
+* Participants
+- Pedro Beaklini
+- Jan-Willem Steeb
+- Joshua Hoskins
+- Joshua Marvil
+- Victor de Souza Magalhaes
+- Srikrishna Sekhar
+
+* Development
+
+** Creation of separated Dev and Main branches
+- Dev branch created.
+
+** Josh H.
+
+*** Done:
+- Auror and Skriba to graph VIPER.
+- Default gridding size
+
+*** on going:
+
+*** Todo:
+
+    
+** Victor
+
+*** Done:
+- Time smoothing of visibilities and pointing.
+
+
+*** On going:
+- ALMA far field calibration:
+  - Which should be prioritized?
+    - Far Field
+    - Near Field
+
+- ALMA Near field holography:
+  - New ASDM bindings are now able to open ALMA near field holographies
+  - We probably will need to write our own filler, options:
+    - ASDM -> MS
+    - ASDM -> holog.zarr (i.e. skipping extract_holog)
+  - After we have an acessible file, we will need to model the near field effects
+
+*** Todo: 
+
+* Validation
+** Ask Pedro what would be a definition of 'done' for OTF validation
+
+On Monday, when you reconnect with Pedro, it would be great if we
+could estimate a definition of 'done' for validation of OTF holography
+for VLA data using AstroHack.  This question is purely from an admin
+perspective (Laura needs to record this in a pop goal) and could
+follow the metric of "good enough for operational use, but we'll keep
+refining heuristics as we learn more."
+
+** Pedro
+
+** Locit demo date
+
+* Next Meeting
+
