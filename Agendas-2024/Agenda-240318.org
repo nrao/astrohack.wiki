@@ -11,54 +11,66 @@
 
 * Development
 
-** Creation of separated Dev and Main branches
-- Dev branch created.
-
 ** Josh H.
 
 *** Done:
-- Auror and Skriba to graph VIPER.
-- Default gridding size
+- Factorization
+- Move dependencies to graphviper
 
 *** on going:
+- New tests
+  - Combine
+  - Core
 
-*** Todo:
+** Srikrishna 
+*** Done:
+- Forked astrohack to his own repository
+- Created prototype of zernicke fitter
 
-    
+*** Ongoing:
+- Adapting zernicke fitting code to work on apertures rather than
+  beams.
+
+
 ** Victor
 
 *** Done:
 - Time smoothing of visibilities and pointing.
-
+- Code review of dev branch.
 
 *** On going:
-- ALMA far field calibration:
-  - Which should be prioritized?
-    - Far Field
-    - Near Field
 
 - ALMA Near field holography:
   - New ASDM bindings are now able to open ALMA near field holographies
-  - We probably will need to write our own filler, options:
-    - ASDM -> MS
+  - We probably will need to write our own filler, the form will be:
     - ASDM -> holog.zarr (i.e. skipping extract_holog)
   - After we have an acessible file, we will need to model the near field effects
 
 *** Todo: 
+- Reading of near field ALMA ASDM to .holog.zarr.
+- Check combine with weights.
+- Check data on the panel OTF blind test.
 
 * Validation
-** Ask Pedro what would be a definition of 'done' for OTF validation
 
-On Monday, when you reconnect with Pedro, it would be great if we
-could estimate a definition of 'done' for validation of OTF holography
-for VLA data using AstroHack.  This question is purely from an admin
-perspective (Laura needs to record this in a pop goal) and could
-follow the metric of "good enough for operational use, but we'll keep
-refining heuristics as we learn more."
+** What validated OTF looks like?
+- OTF mode is validate.
+
+*** What Astrohack validated looks like?
+- ONGOING Aperture image quality measured quantitavely.
+- TODO Panels matching within 15 mils from the blind test.
+- TODO Optical misaligment fitting values.
+- TODO Check fully sampled short dump time holographies.
+- TODO Check corrections for Antenna 16 damaged panel.
 
 ** Pedro
+- Blind test with panels
+  - Close to detection limits.
+  - astrohack.panel did not detect displacements as well as AIPS.
 
-** Locit demo date
+** Locit test date
+- At the next antenna move in about a month.
 
 * Next Meeting
+- April First 2024.
 
