@@ -5,7 +5,6 @@
 - Pedro Beaklini
 - Jan-Willem Steeb
 - Joshua Hoskins
-- Joshua Marvil
 - Victor de Souza Magalhaes
 - Srikrishna Sekhar
 
@@ -14,19 +13,24 @@
 ** Josh H.
 
 *** Done:
+- New tests
 
 *** on going:
-- New tests
-  - Combine
-  - Core
+- Panel parameter exploration
 
 ** Srikrishna 
 *** Done:
-
-*** Ongoing:
 - Adapting zernicke fitting code to work on apertures rather than
   beams.
+  - Fit does not work on the tutorial VLA data.
 
+*** Ongoing:
+- Trying to run VLA S band holography.
+  - it fails in extract_holog.
+
+*** Todo:
+- Check master on the S band dataset.
+  - create a ticket if problem is still there.
 
 ** Victor
 
@@ -46,12 +50,13 @@
 - Test usability of the NF data in astrohack.holog.
 - Near field effects modelling.
 
+- New ticket on panel
+  - Mark panels with failed fits
+
 * Validation
 
-
-** Pedro
-
 ** Locit test date
+- After April 20th
 
 * Next Meeting
-
+April 15th
