@@ -1,0 +1,57 @@
+#+DATE: Apr 1st 2024
+
+
+* Participants
+- Pedro Beaklini
+- Jan-Willem Steeb
+- Joshua Hoskins
+- Joshua Marvil
+- Victor de Souza Magalhaes
+- Srikrishna Sekhar
+
+* Development
+  
+** Josh H.
+
+*** Done:
+
+*** on going:
+- New tests
+  - Combine
+  - Core
+
+** Srikrishna 
+*** Done:
+
+*** Ongoing:
+- Adapting zernicke fitting code to work on apertures rather than
+  beams.
+
+
+** Victor
+
+*** Done:
+- About 90% of the ALMA near-field actual code.
+- Check combine with weights (problem was a small bug on the
+  dimensionality of weights).
+
+
+*** On going:
+- Testing of the produced .holog.zarr file (plotting readability in astrohack)
+- Documentation on the filler.
+- Where shall it be stored for larger availability.
+
+*** Todo: 
+- Exclude bad pointing data before merging with tp data.
+- Test usability of the NF data in astrohack.holog.
+- Near field effects modelling.
+
+* Validation
+
+
+** Pedro
+
+** Locit test date
+
+* Next Meeting
+
