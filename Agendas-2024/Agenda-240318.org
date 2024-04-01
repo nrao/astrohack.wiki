@@ -54,7 +54,7 @@
 * Validation
 
 ** What validated OTF looks like?
-- OTF mode is validate.
+- OTF mode is validated.
 
 *** What Astrohack validated looks like?
 - ONGOING Aperture image quality measured quantitavely.
@@ -67,6 +67,8 @@
 - Blind test with panels
   - Close to detection limits.
   - astrohack.panel did not detect displacements as well as AIPS.
+
+
 
 ** Locit test date
 - At the next antenna move in about a month.
