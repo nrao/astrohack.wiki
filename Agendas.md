@@ -1,4 +1,5 @@
 # 2024
+- [July 30](./Agenda-240730)
 - [April 1](./Agenda-240401)
 - [March 18](./Agenda-240318)
 - [January 22](./Agenda-240122)

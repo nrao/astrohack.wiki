@@ -50,7 +50,7 @@ progress. Apertures produced with the current version are not to be
 used for panel adjustments.
 
 Instructions on how to use Astrohack with ALMA near field holographies
-can be found [[./astrohak-for-alma-nf][here]].
+can be found [[./AstroHACK-for-NF-ALMA][here]].
 
 *** Actions
 - VSM will send the dataset and instructions on how to run astrohack
