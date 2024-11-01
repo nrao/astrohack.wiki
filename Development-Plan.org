@@ -7,53 +7,61 @@
 * Overview
 This document tracks the major development challenges foreseen for astrohack.
 
-|------------------------+---------------------------+--------------------------+---------------|
-| Milestone              | Challenge                 | Status                   | Collaborators |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]            | [[https://github.com/casangi/astrohack/wiki/Development-Plan#pointed-holography][Pointed Holography]]        | in Validation            | PB            |
-|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#on-the-fly-holography][OTF Holography]]            | in Validation            | PB            |
-|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#antenna-position-corrections-astrohacklocit][Antenna positions]]         | Validation to start soon | GM, PB        |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/3][ALMA Support]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#near-field-holography][Near Field Holography]]     | ongoing                  | JM, JAGV      |
-|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#far-field-holography][Far Field Holography]]      | ongoing                  | JM, PJ        |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/4][ngVLA Support]]          | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-optical-design][Optical Design]]            | Not started              |               |
-| (Ant. Proto. Feb 2025) | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]              | Started                  | JM            |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/5][Aperture Models]]        |                           | Not Started              | SkK           |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/7][Other Telescopes]]       | [[https://github.com/casangi/astrohack/wiki/Development-Plan#different-antenna-designs][Different Antenna designs]] | Not Started              |               |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/6][Single Dish]]            |                           | Not Started              |               |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/1][Demo Release]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#initial-code-sprint][Initial code sprint]]       | Completed February 2023  | URV           |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/8][API Development]]        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#api-design][API Design]]                | Completed April 2023     | URV           |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/10][CI and Tests]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#test-pipeline-on-github][Setting up test pipeline]]  | Completed October 2023   | SC, NS, AW    |
-|------------------------+---------------------------+--------------------------+---------------|
-| [[https://github.com/casangi/astrohack/milestone/9][Benchmarking]]           |                           | Uncertain                | AM            |
-|------------------------+---------------------------+--------------------------+---------------|
+|------------------------+------------------------------+----------------------------+---------------|
+| Milestone              | Challenge                    | Status                     | Collaborators |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/2][VLA support]]            | [[https://github.com/casangi/astrohack/wiki/Development-Plan#holography][Holography]]                   | Final stages of Validation | PB            |
+|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#antenna-position-corrections-astrohacklocit][Antenna position corrections]] | waiting validation         | GM, PB        |
+|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#pointing-corrections-astrohackpeek][Pointing corrections]]         | Not started                |               |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/3][ALMA Support]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#near-field-holography][Near Field Holography]]        | Started                    | JM, JAGV      |
+|                        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#far-field-holography][Far Field Holography]]         | Started                    | JM, PJ        |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/4][ngVLA Support]]          | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-optical-design][Optical Design]]               | Started                    | ngVLA team    |
+| (Ant. Proto. Mar 2025) | [[https://github.com/casangi/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]                 | Started                    | JM            |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/5][Aperture Models]]        |                              | Not Started                | SkS           |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/7][Other Telescopes]]       | [[https://github.com/casangi/astrohack/wiki/Development-Plan#different-antenna-designs][Different Antenna designs]]    | Not Started                |               |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/6][Single Dish]]            |                              | Not Started                |               |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/1][Demo Release]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#initial-code-sprint][Initial code sprint]]          | Completed February 2023    | URV           |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/8][API Development]]        | [[https://github.com/casangi/astrohack/wiki/Development-Plan#api-design][API Design]]                   | Completed April 2023       | URV           |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/10][CI and Tests]]           | [[https://github.com/casangi/astrohack/wiki/Development-Plan#test-pipeline-on-github][Setting up test pipeline]]     | Completed October 2023     | SC, NS, AW    |
+|------------------------+------------------------------+----------------------------+---------------|
+| [[https://github.com/casangi/astrohack/milestone/9][Benchmarking]]           |                              | Uncertain                  | AM            |
+|------------------------+------------------------------+----------------------------+---------------|
 
 * VLA Support
 
-** Pointed Holography
-Regular VLA holographies are well supported in astrohack.  They are
-currently being validated by VLA operations.  A comparison against
-AIPS results in very similar results (>90% agreement).
+** Holography
 
-** On-the-Fly Holography
-VLA's OTF holography mode is currently being tested and validated by
-VLA operations.  This mode is very recent (second half of 2023) and
-even it's observation scripts are under validation. The data produced
-in this mode is being reduced in both AIPS and astrohack to test the
-feasibility of this holographic mode. Data rates seem to be important.
+Holographies with the VLA are well supported and in the final stages
+of validation.  Tests against AIPS have resulted in corrections being
+very similar, with 95% agreement in screw corrections between the two
+softwares.  Another validation test that has been carried out is
+comparing antenna surfaces between On-the-fly and step
+holographies. This AIPS independent test shows a recoverability of
+screw adjustments that is > 95%.
 
 ** Antenna position corrections (/astrohack.locit/)
 
 The antenna position correction determination piece of astrohack,
 locit, has been tested against AIPS attaining very similar results and
-its validation is slated to start in the first quarter of 2024.
+its validation is slated to start in the last quarter of 2024.
+
+** Pointing corrections (/astrohack.peek/)
+
+The need for the inclusion of antenna pointing corrections in
+astrohack has been identified in the first quarter of FY2025.
+Currently there is no implementation of this in astrohack. Effort on
+this front is slated to begin 2025, Probably after the initial round
+of tests with the ngVLA antenna prototype.
+
+
 
 * ALMA Support
 
@@ -108,33 +116,29 @@ be completely foreseen as of now, However, two challenges are already
 foreseen, the impacts of the new optical design and the new type of
 panel arrangement on the antenna surface.
 
-** New optical design
+Most developments for ngVLA support are expected to be operational for
+the initial round of tests slated to begin in March 2025.
 
-The new optical design will introduce several new challenges, the most
-impactful are probably how to disentangle the effects of the secondary
-mirror from the primary mirror, and the phase effects caused by the
-Gregorian optics.
+** New optical design (Phase fitting)
+
+The new optical design introduces several new challenges, the most
+impactful for astrohack is the fact that the new design uses shaped
+optics. The usage of shaped optics requires that we compute light
+paths numerically, which impacts how focus and pointing errors are
+corrected in aperture phases.
+
+A need for a fast ray-tracing solution has been identified and efforts
+are underway to produce a fast ray-tracing phase fitting code to
+correct aperture phases.
 
 *** Secondary mirror effects
 
-Contrary to the VLA the ngVLA design includes a segmented secondary
+Contrary to the VLA, the ngVLA design includes a segmented secondary
 mirror with adjustable panels. It still remains unclear if we will be
 able to distinguish the surface deviations from the secondary from the
 those of the primary mirror as they will probably appear superimposed over
 each other on the aperture image.
 
-*** Phase effects
-
-The phase of the aperture images usually present small phase effects
-that need to be corrected before surface deviations can be estimated.
-These effects are caused by small optical misalignments, such as the
-mirrors being slightly off axis from each other or the source being
-slightly out of focus.
-
-Currently all the telescopes supported by astrohack have cassegrain
-optics, which simplifies these corrections. The offset Gregorian
-design will present a challenge as similar misalignments will present
-themselves differently.
 
 ** New type of panel layout
 
@@ -151,12 +155,14 @@ The creation of aperture models for the telescopes in intended to help
 in advanced imaging techniques.  The expected route here is that we
 will be able to add some code already written by SkK to fit Zernicke
 Polynomials to apertures produced by /astrohack.holog/.
+
 * Support for other telescopes
+
 ** Different Antenna designs
 Antennas with complicated optical designs and panel arrangements might
-difficult to support.  However a few, such as Meerkat, and GBT have
-optical designs very similar to ngVLA and this might simplify the
-process of incorporating these observatories.
+difficult to support. However a few, such as Meerkat, and GBT have
+optical designs somewhat similar to the ngVLA and this might simplify
+the process of incorporating these observatories.
 
 * Single dish Support
 We would like to be able to support single dish antennas to be able to
