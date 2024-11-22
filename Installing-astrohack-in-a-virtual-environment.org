@@ -1,0 +1,6 @@
+* Downloading
+
+For convenience we have created an installation script for astrohack that installs it in a python virtual environment (venv).
+This venv is created using python 3.11 and is installed in at `~/.local/python/venvs`.
+The last thing that the installation script does is to create convenience functions that are highly recommended as they simply the use of the venv.
+
