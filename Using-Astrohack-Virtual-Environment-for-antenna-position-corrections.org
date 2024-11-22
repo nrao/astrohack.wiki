@@ -1,0 +1,16 @@
+* Foreword
+
+This guide assumes that astrohack was installed in a virtual environment (venv) with the convenience functions as described [[./Installing-astrohack-in-a-virtual-environment][here]] and that the data has been downloaded as an ASDM.
+
+* Downloading reduction scripts
+
+The first step in the data reduction is to download the scripts to be used in the reduction, this can be done by using a convenience script:
+```
+$ get_locit_scripts
+```
+This will download 3 scripts to the current working directory:'
+- pre_locit_script.py : this is the CASA script for data calibration.
+- exec-locit.py : This is the script that runs locit and produces the relevant plots.
+- export_to_parminator.py : This is the script that exports locit results to a parminator compliant file.
+
+* Running pre_locit.py in CASA
