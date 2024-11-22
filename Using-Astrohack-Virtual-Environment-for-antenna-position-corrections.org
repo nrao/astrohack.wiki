@@ -53,3 +53,6 @@ optional arguments:
   -s SCANS_TO_FLAG, --scans_to_flag SCANS_TO_FLAG
                         Comma separated list of scans to flag, default is no scan to flag
 ```
+
+The user can then run the script by specifying the ASDM name (or a MS name if importasdm has already been run in advance by using flag `-m`) and an `output_name`. This `output_name` will be the basename for the products created by this script.
+The script uses 0319+415 as the default fringe fit source, and antenna ea23 as the default reference antenna, if either of those are not present on the dataset the script will throw an error before executing any CASA step. 
