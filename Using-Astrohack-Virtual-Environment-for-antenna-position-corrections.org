@@ -13,4 +13,43 @@ This will download 3 scripts to the current working directory:'
 - exec-locit.py : This is the script that runs locit and produces the relevant plots.
 - export_to_parminator.py : This is the script that exports locit results to a parminator compliant file.
 
-* Running pre_locit.py in CASA
+* Running pre_locit_script.py in CASA
+
+This script contains a basic command line interface to control its parameters, because of this it must be run in CASA in the command line mode, i.e.:
+```
+$ casa -c pre_locit_script.py -h
+```
+The output of the pre_locit_script.py script called with the `-h` flag is the help which should look like this:
+```
+15:55 $ casa -c pre-locit-script.py baseline.ms teste1 -h
+
+optional configuration file config.py not found, continuing CASA startup without it
+
+Using matplotlib backend: TkAgg
+Telemetry initialized. Telemetry will send anonymized usage statistics to NRAO.
+You can disable telemetry by adding the following line to the config.py file in your rcdir (e.g. ~/.casa/config.py):
+telemetry_enabled = False
+--> CrashReporter initialized.
+CASA 6.5.5.21 -- Common Astronomy Software Applications [6.5.5.21]
+
+--------------------------------------------------------------------------------
+
+usage: pre-locit-script.py [-h] [-m] [-f FRINGE_FIT_SOURCE] [-r REFERENCE_ANTENNA] [-s SCANS_TO_FLAG] input_dataset output_name
+
+CASA pre-locit script
+Execute fringe fit, averaging and phase cal to produce the cal table to ingested by astrohack's locit
+
+positional arguments:
+  input_dataset         Input dataset usually an ASDM
+  output_name           Base name for output name produced by this script
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -m, --is_ms           Input file is a MS rather than an ASDM
+  -f FRINGE_FIT_SOURCE, --fringe_fit_source FRINGE_FIT_SOURCE
+                        Fringe fit source, default is 0319+415
+  -r REFERENCE_ANTENNA, --reference_antenna REFERENCE_ANTENNA
+                        Choose reference antenna for fringe fit and phase cal, default is ea23
+  -s SCANS_TO_FLAG, --scans_to_flag SCANS_TO_FLAG
+                        Comma separated list of scans to flag, default is no scan to flag
+```
