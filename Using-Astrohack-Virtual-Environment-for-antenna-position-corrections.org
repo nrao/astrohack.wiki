@@ -93,3 +93,28 @@ options:
   -f FIT_ENGINE, --fit_engine FIT_ENGINE
                         Choose the fitting engine, default is "scipy" other available engine is "linear algebra"
 ```
+Several options are available, but usually only `--antennas` and `--combination` will be used as they control the antennas for which we want position correction solutions and how to combine the different spectral windows to obtain a solution.
+The flag `-d` can be used to display the plots as the script is executing.
+
+After the user is satisfied with the results we can export the results to a parminator file by calling the `export_to_parminator.py` script.
+Like the other scripts it has a help that can be accessed with the `-h` flag:
+```
+16:59 $ python export_to_parminator.py -h
+usage: export_to_parminator.py [-h] [-t CORRECTION_THRESHOLD] [-a ANTENNAS] position_file parminator_file
+
+Export position corrections to parminator
+
+This script executes a subset of locit's features, for a more detailed tutorial see:
+https://astrohack.readthedocs.io/en/stable/locit_tutorial.html
+
+positional arguments:
+  position_file         position.zarr file produced by locit
+  parminator_file       Name for the output parminator file
+
+options:
+  -h, --help            show this help message and exit
+  -t CORRECTION_THRESHOLD, --correction_threshold CORRECTION_THRESHOLD
+                        Threshold for including corrections in meters, default is 0.01
+  -a ANTENNAS, --antennas ANTENNAS
+                        Comma separated list of antennas to be processed, default is all antennas
+```
