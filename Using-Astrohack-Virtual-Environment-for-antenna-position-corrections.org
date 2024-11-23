@@ -55,4 +55,41 @@ optional arguments:
 ```
 
 The user can then run the script by specifying the ASDM name (or a MS name if importasdm has already been run in advance by using flag `-m`) and an `output_name`. This `output_name` will be the basename for the products created by this script.
-The script uses 0319+415 as the default fringe fit source, and antenna ea23 as the default reference antenna, if either of those are not present on the dataset the script will throw an error before executing any CASA step. 
+The script uses 0319+415 as the default fringe fit source, and antenna ea23 as the default reference antenna, if either of those are not present on the dataset the script will throw an error before executing any CASA step.
+
+Execution can be quite long as fringe fit may take close to 1 hour to execute depending on the size of the pointing dataset.
+
+* Running exec_locit.py
+
+For running `exec_locit.py` we need to first activate the astrohack venv:
+```
+$ activate_astrohack
+```
+With the venv activated we can then call `exec_locit.py` with the `-h` flag to have a look at its help:
+```
+16:59 $ python exec_locit.py -h
+usage: exec_locit.py [-h] [-d] [-a ANTENNAS] [-c COMBINATION] [-p POLARIZATION] [-k] [-e ELEVATION_LIMIT] [-f FIT_ENGINE] caltable
+
+Execute locit with a phase cal table produced by CASA
+
+This script executes a subset of locit's features, for a more detailed tutorial see:
+https://astrohack.readthedocs.io/en/stable/locit_tutorial.html
+
+positional arguments:
+  caltable              Phase cal table
+
+options:
+  -h, --help            show this help message and exit
+  -d, --display_plots   Display plots during script execution
+  -a ANTENNAS, --antennas ANTENNAS
+                        Comma separated list of antennas to be processed, default is all antennas
+  -c COMBINATION, --combination COMBINATION
+                        How to combine different spws to for locit processing, valid values are: no, simple or difference, default is simple
+  -p POLARIZATION, --polarization POLARIZATION
+                        Which polarization hands to be used for locit processing, for the VLA options are: both, L or R, default is both
+  -k, --fit_kterm       Fit antennas K term (i.e. Offset between azimuth and elevation axes)
+  -e ELEVATION_LIMIT, --elevation_limit ELEVATION_LIMIT
+                        Lowest elevation of data for consideration in degrees, default is 10
+  -f FIT_ENGINE, --fit_engine FIT_ENGINE
+                        Choose the fitting engine, default is "scipy" other available engine is "linear algebra"
+```
