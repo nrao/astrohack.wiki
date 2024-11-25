@@ -3,7 +3,7 @@
 For convenience we have created an installation script for astrohack
 that installs it in a python virtual environment (venv).  This venv is
 created using python 3.11 and is usually installed at
-**~/.local/python/venvs**.  The last thing that the installation script
+*~/.local/python/venvs*.  The last thing that the installation script
 does is to create convenience functions that are highly recommended as
 they simplify the use of the venv.
 
@@ -12,17 +12,17 @@ on the machine the user intends to use for astrohack reduction.
 
 * Downloading and installing
 
-The installation script can be downloaded [[https://github.com/casangi/astrohack/raw/main/etc/installation/astrohack_install.sh][here]].  To run the
+The installation script can be downloaded [[https://github.com/casangi/astrohack/raw/main/etc/installation/astrohack_install.sh][here]]. To run the
 installation script it is necessary to make it executable, and then it
 can be executed:
-```sh
+```bash
 $ chmod u+x astrohack_install.sh
 $ ./astrohack_install.sh
 ```
 There will be 3 questions during execution:
-1. Installation location, for default just press <enter>.
-2. Python executable for venv creation, for default just press <enter>.
-3. The name for the venv, for default just press <enter>.
+1. Installation location, for default just press *<enter>*.
+2. Python executable for venv creation, for default just press *<enter>*.
+3. The name for the venv, for default just press *<enter>*.
 
 After this questions the script will first create the venv, followed
 by updating pip and then it installs astrohack.  When all of this is
@@ -37,12 +37,19 @@ invoking the environment:
 ```bash
 $ activate_astrohack
 ```
+
 If the venv is correctly installed the prompt will change by the
-addition of the venv name.  To exit the venv the user should use the
-deactivate command:
+addition of the venv name. For a simple test, the user can open an
+Ipython session inside the venv and try to import astrohack:
+```python
+from astrohack import locit
+```
+If the installation happened without any problems the user will see no
+error messages.  To exit the venv the user should use the deactivate
+command:
 ```bash
 $ deactivate
-```
+``` 
 
 
 
