@@ -17,14 +17,14 @@
 ## User Documentation
 
 ### Installation & API
-[Installing Astrohack in a Virtual environment](./Installing-astrohack-in-a-virtual-environment)
-[Full user facing API](https://astrohack.readthedocs.io/en/stable/api.html)
+* [Installing Astrohack in a Virtual environment](./Installing-astrohack-in-a-virtual-environment)
+* [Full user facing API](https://astrohack.readthedocs.io/en/stable/api.html)
 
 ### Holography
-[VLA holography tutorial](https://astrohack.readthedocs.io/en/stable/tutorial_vla.html)
-[Holography visualization tutorial](https://astrohack.readthedocs.io/en/stable/visualization_tutorial.html)
-[AstroHACK for ALMA Near Field holographies](./AstroHACK-for-NF-ALMA)
+* [VLA holography tutorial](https://astrohack.readthedocs.io/en/stable/tutorial_vla.html)
+* [Holography visualization tutorial](https://astrohack.readthedocs.io/en/stable/visualization_tutorial.html)
+* [AstroHACK for ALMA Near Field holographies](./AstroHACK-for-NF-ALMA)
 
 ### Antenna position Corrections
-[Obtaining Antenna position corrections](./Using-Astrohack-Virtual-Environment-for-antenna-position-corrections)
-[Complete LOCIT Tutorial](https://astrohack.readthedocs.io/en/stable/locit_tutorial.html)
+* [Obtaining Antenna position corrections](./Using-Astrohack-Virtual-Environment-for-antenna-position-corrections)
+* [Complete LOCIT Tutorial](https://astrohack.readthedocs.io/en/stable/locit_tutorial.html)
