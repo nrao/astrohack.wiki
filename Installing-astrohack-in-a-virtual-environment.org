@@ -1,10 +1,14 @@
 * Introduction
 
-For convenience we have created an installation script for astrohack that installs it in a python virtual environment (venv).
-This venv is created using python 3.11 and is installed in at `~/.local/python/venvs`.
-The last thing that the installation script does is to create convenience functions that are highly recommended as they simply the use of the venv.
+For convenience we have created an installation script for astrohack
+that installs it in a python virtual environment (venv).  This venv is
+created using python 3.11 and is installed in at
+`~/.local/python/venvs`.  The last thing that the installation script
+does is to create convenience functions that are highly recommended as
+they simply the use of the venv.
 
-WARNING: VENVS ARE NOT PORTABLE, these instructions must be executed on the machine the user intends to use for astrohack reduction.
+WARNING: VENVS ARE NOT PORTABLE, these instructions must be executed
+on the machine the user intends to use for astrohack reduction.
 
 * Downloading and installing
 
@@ -29,8 +33,10 @@ $ activate_astrohack
 ```
 If the venv is correctly installed the prompt will change by the addition of the venv name.
 To exit the venv the user should use the deactivate command:
-```
+```bash
 $ deactivate
 ```
+
+
 
 
