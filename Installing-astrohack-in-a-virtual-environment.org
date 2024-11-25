@@ -2,18 +2,19 @@
 
 For convenience we have created an installation script for astrohack
 that installs it in a python virtual environment (venv).  This venv is
-created using python 3.11 and is installed in at
-`~/.local/python/venvs`.  The last thing that the installation script
+created using python 3.11 and is usually installed at
+*~/.local/python/venvs`*.  The last thing that the installation script
 does is to create convenience functions that are highly recommended as
-they simply the use of the venv.
+they simplify the use of the venv.
 
 WARNING: VENVS ARE NOT PORTABLE, these instructions must be executed
 on the machine the user intends to use for astrohack reduction.
 
 * Downloading and installing
 
-The installation script can be downloaded [[https://github.com/casangi/astrohack/raw/main/etc/installation/astrohack_install.sh][here]].
-To run the installation script it is necessary to make it executable, and then it can be executed:
+The installation script can be downloaded [[https://github.com/casangi/astrohack/raw/main/etc/installation/astrohack_install.sh][here]].  To run the
+installation script it is necessary to make it executable, and then it
+can be executed:
 ```bash
 $ chmod u+x astrohack_install.sh
 $ ./astrohack_install.sh
@@ -23,19 +24,27 @@ There will be 3 questions during execution:
 2. Python executable for venv creation, for default just press <enter>.
 3. The name for the venv, for default just press <enter>.
 
-After this questions the script will first create the venv, followed by updating pip and then it installs astrohack.
-When all of this is done (should take a few minutes to download and install all astrohack dependencies), the script will then ask if the user wants to install the convenience functions. 
-Unless the user is reinstalling with the same venv name and location the user should always install the convenience functions.
+After this questions the script will first create the venv, followed
+by updating pip and then it installs astrohack.  When all of this is
+done (should take a few minutes to download and install all astrohack
+dependencies), the script will then ask if the user wants to install
+the convenience functions.  Unless the user is reinstalling with the
+same venv name and location the user should always install the
+convenience functions.
 
-When the installation is done the user can check that it worked by invoking the environment:
-```
+When the installation is done the user can check that it worked by
+invoking the environment:
+```bash
 $ activate_astrohack
 ```
-If the venv is correctly installed the prompt will change by the addition of the venv name.
-To exit the venv the user should use the deactivate command:
+If the venv is correctly installed the prompt will change by the
+addition of the venv name.  To exit the venv the user should use the
+deactivate command:
 ```bash
 $ deactivate
 ```
+
+
 
 
 
