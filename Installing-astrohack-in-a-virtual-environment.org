@@ -3,7 +3,7 @@
 For convenience we have created an installation script for astrohack
 that installs it in a python virtual environment (venv).  This venv is
 created using python 3.11 and is usually installed at
-*~/.local/python/venvs`*.  The last thing that the installation script
+**~/.local/python/venvs**.  The last thing that the installation script
 does is to create convenience functions that are highly recommended as
 they simplify the use of the venv.
 
@@ -15,7 +15,7 @@ on the machine the user intends to use for astrohack reduction.
 The installation script can be downloaded [[https://github.com/casangi/astrohack/raw/main/etc/installation/astrohack_install.sh][here]].  To run the
 installation script it is necessary to make it executable, and then it
 can be executed:
-```bash
+```sh
 $ chmod u+x astrohack_install.sh
 $ ./astrohack_install.sh
 ```
