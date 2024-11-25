@@ -47,8 +47,7 @@ from astrohack import locit
 If the installation happened without any problems the user will see no
 error messages.  To exit the venv the user should use the deactivate
 command:
-
-```bash
+```
 $ deactivate
 ``` 
 
