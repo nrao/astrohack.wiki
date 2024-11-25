@@ -12,7 +12,7 @@ on the machine the user intends to use for astrohack reduction.
 
 * Downloading and installing
 
-The installation script can be downloaded [[https://github.com/casangi/astrohack/raw/main/etc/installation/astrohack_install.sh][here]]. To run the
+The installation script can be downloaded [[https://github.com/casangi/astrohack/raw/main/etc/installation/astrohack-install.sh][here]]. To run the
 installation script it is necessary to make it executable, and then it
 can be executed:
 ```bash
