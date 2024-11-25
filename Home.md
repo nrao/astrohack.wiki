@@ -1,4 +1,4 @@
-# AstroHack Design and Development Documents
+# AstroHack's Design, Development and User Documentations
 ## Design and Development
 
 *  [Weekly Meeting Slides](https://docs.google.com/presentation/d/1rr_bYqnhVwVo7jIxasMuxsn9p8tpoeD7X9R80czyGn4/edit?usp=sharing)
@@ -13,3 +13,18 @@
 ## Development plan
 
 * [Astrohack Development Plan](https://github.com/casangi/astrohack/wiki/Development-Plan)
+
+## User Documentation
+
+### Installation & API
+[Installing Astrohack in a Virtual environment](./Installing-astrohack-in-a-virtual-environment)
+[Full user facing API](https://astrohack.readthedocs.io/en/stable/api.html)
+
+### Holography
+[VLA holography tutorial](https://astrohack.readthedocs.io/en/stable/tutorial_vla.html)
+[Holography visualization tutorial](https://astrohack.readthedocs.io/en/stable/visualization_tutorial.html)
+[AstroHACK for ALMA Near Field holographies](./AstroHACK-for-NF-ALMA)
+
+### Antenna position Corrections
+[Obtaining Antenna position corrections](./Using-Astrohack-Virtual-Environment-for-antenna-position-corrections)
+[Complete LOCIT Tutorial](https://astrohack.readthedocs.io/en/stable/locit_tutorial.html)
