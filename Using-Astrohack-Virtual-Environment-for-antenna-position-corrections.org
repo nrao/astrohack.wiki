@@ -104,7 +104,7 @@ $ activate_astrohack
 With the venv activated we can then call *exec_locit.py* with the *-h*
 flag to have a look at its help:
 
-```bash
+```
 $ python exec_locit.py -h
 usage: exec_locit.py [-h] [-d] [-a ANTENNAS] [-c COMBINATION] [-p POLARIZATION] [-k] [-e ELEVATION_LIMIT] [-f FIT_ENGINE] caltable
 
@@ -153,13 +153,13 @@ to a parminator file by calling the *export_to_parminator.py* script.
 Like the other scripts it has a help that can be accessed with the
 *-h* flag:
 
-```bash
+```
 $ python export_to_parminator.py -h
 usage: export_to_parminator.py [-h] [-t CORRECTION_THRESHOLD] [-a ANTENNAS] position_file parminator_file
 
 Export position corrections to parminator
 
-This script executes a subset of locit\'s features, for a more detailed tutorial see:
+This script executes a subset of locit's features, for a more detailed tutorial see:
 https://astrohack.readthedocs.io/en/stable/locit_tutorial.html
 
 positional arguments:
