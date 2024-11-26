@@ -54,6 +54,21 @@ $ deactivate
 After installing the user can then go on to [[./Using-Astrohack-Virtual-Environment-for-antenna-position-corrections][Obtaining Antenna Position
 corrections]].
 
+* Updating astrohack inside the VENV
+
+Every now and then a new release of astrohack will come along with new functionalities and/or bug fixes. To update astrohack it is necessary to first get into the venv and then we can call pip to update astrohack:
+```bash
+$ activate_astrohack
+$ pip install astrohack --upgrade
+```
+If the user is not going to use astrohack straight away it is recommended to deactivate the venv after doing the update:
+```bash
+$ deactivate
+```
+
+* Installation or execution problems
+If the user encounters any issues during installation and/or execution of astrohack they should leave an issue here on github or write an e-mail to Victor de Souza.
+
 
 
 
