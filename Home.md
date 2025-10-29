@@ -12,7 +12,7 @@
 
 ## Development plan
 
-* [Astrohack Development Plan](https://github.com/casangi/astrohack/wiki/Development-Plan)
+* [Astrohack Development Plan](https://github.com/nrao/astrohack/wiki/Development-Plan)
 
 ## User Documentation
 
