@@ -18,7 +18,7 @@ This document tracks the major development challenges foreseen for astrohack.
 |                        | [[https://github.com/nrao/astrohack/wiki/Development-Plan#far-field-holography][Far Field Holography]]         | Started                    | JM, PJ        |
 |------------------------+------------------------------+----------------------------+---------------|
 | [[https://github.com/nrao/astrohack/milestone/4][ngVLA Support]]          | [[https://github.com/nrao/astrohack/wiki/Development-Plan#new-optical-design][Optical Design]]               | Completed Summer 2025      | ngVLA team    |
-| (Ant. Proto. Mar 2025) | [[https://github.com/nrao/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]                 | Completed Summer 2025      | JM            |
+| (Ant. Proto. Mar 2026) | [[https://github.com/nrao/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]                 | Completed Summer 2025      | JM            |
 |------------------------+------------------------------+----------------------------+---------------|
 | [[https://github.com/nrao/astrohack/milestone/5][Aperture Models]]        |                              | Completed Summer 2025      | SkS           |
 |------------------------+------------------------------+----------------------------+---------------|
