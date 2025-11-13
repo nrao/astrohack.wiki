@@ -6,9 +6,9 @@
 
 ## References
 *  [CASA stakeholder long-term plans](https://open-confluence.nrao.edu/display/CASA/Stakeholder+Long+Term+Plans#StakeholderLongTermPlans-ngVLA)
-*  [AstroHack 12 April 2023 Summary Presentation (Demo Release)](https://docs.google.com/presentation/d/10ODqpCTO7oBbGI8M1JWLeL3-K-FZ7AB-paqEKkBTNmU/edit?usp=sharing)
-*  [VLA Validation Planning](https://docs.google.com/document/d/1HGugRYzL8A7Ad5IwM8liLLfh7KkC0fAhVUsRpfSmTdA/edit?usp=sharing)
-*  [AstroHack Paper Draft](https://www.overleaf.com/4595446558vgnskfxzfyvr)
+<!--*  [AstroHack 12 April 2023 Summary Presentation (Demo Release)](https://docs.google.com/presentation/d/10ODqpCTO7oBbGI8M1JWLeL3-K-FZ7AB-paqEKkBTNmU/edit?usp=sharing)-->
+<!--*  [VLA Validation Planning](https://docs.google.com/document/d/1HGugRYzL8A7Ad5IwM8liLLfh7KkC0fAhVUsRpfSmTdA/edit?usp=sharing)-->
+<!--*  [AstroHack Paper Draft](https://www.overleaf.com/4595446558vgnskfxzfyvr)-->
 
 ## Development plan
 
@@ -17,14 +17,14 @@
 ## User Documentation
 
 ### Installation & API
-* [Installing Astrohack in a Virtual environment](./Installing-astrohack-in-a-virtual-environment)
+* [Installing Astrohack in a Virtual environment](https://astrohack.readthedocs.io/en/stable/astrohack_installation.html)
 * [Full user facing API](https://astrohack.readthedocs.io/en/stable/api.html)
 
 ### Holography
 * [VLA holography tutorial](https://astrohack.readthedocs.io/en/stable/tutorial_vla.html)
 * [Holography visualization tutorial](https://astrohack.readthedocs.io/en/stable/visualization_tutorial.html)
-* [AstroHACK for ALMA Near Field holographies](./AstroHACK-for-NF-ALMA)
+* [AstroHACK for ALMA Near Field holographies](https://astrohack.readthedocs.io/en/stable/AstroHACK-for-NF-ALMA.html)
 
 ### Antenna position Corrections
-* [Obtaining Antenna position corrections](./Using-Astrohack-Virtual-Environment-for-antenna-position-corrections)
+* [Obtaining Antenna position corrections](https://astrohack.readthedocs.io/en/stable/AstroHACK_under_a_venv_for_locit.html)
 * [Complete LOCIT Tutorial](https://astrohack.readthedocs.io/en/stable/locit_tutorial.html)
