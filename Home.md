@@ -1,7 +1,7 @@
 # AstroHack's Design, Development and User Documentations
 ## Design and Development
 
-//*  [Weekly Meeting Slides](https://docs.google.com/presentation/d/1rr_bYqnhVwVo7jIxasMuxsn9p8tpoeD7X9R80czyGn4/edit?usp=sharing)
+<!--*  [Weekly Meeting Slides](https://docs.google.com/presentation/d/1rr_bYqnhVwVo7jIxasMuxsn9p8tpoeD7X9R80czyGn4/edit?usp=sharing)-->
 *  [User documentation (readthedocs)](https://astrohack.readthedocs.io/en/stable/)
 
 ## References
