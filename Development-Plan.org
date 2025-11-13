@@ -17,10 +17,10 @@ This document tracks the major development challenges foreseen for astrohack.
 | [[https://github.com/nrao/astrohack/milestone/3][ALMA Support]]           | [[https://github.com/nrao/astrohack/wiki/Development-Plan#near-field-holography][Near Field Holography]]        | Started                    | JM, JAGV      |
 |                        | [[https://github.com/nrao/astrohack/wiki/Development-Plan#far-field-holography][Far Field Holography]]         | Started                    | JM, PJ        |
 |------------------------+------------------------------+----------------------------+---------------|
-| [[https://github.com/nrao/astrohack/milestone/4][ngVLA Support]]          | [[https://github.com/nrao/astrohack/wiki/Development-Plan#new-optical-design][Optical Design]]               | Started                    | ngVLA team    |
-| (Ant. Proto. Mar 2025) | [[https://github.com/nrao/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]                 | Started                    | JM            |
+| [[https://github.com/nrao/astrohack/milestone/4][ngVLA Support]]          | [[https://github.com/nrao/astrohack/wiki/Development-Plan#new-optical-design][Optical Design]]               | Completed Summer 2025      | ngVLA team    |
+| (Ant. Proto. Mar 2025) | [[https://github.com/nrao/astrohack/wiki/Development-Plan#new-type-of-panel-layout][Panel layout]]                 | Completed Summer 2025      | JM            |
 |------------------------+------------------------------+----------------------------+---------------|
-| [[https://github.com/nrao/astrohack/milestone/5][Aperture Models]]        |                              | Not Started                | SkS           |
+| [[https://github.com/nrao/astrohack/milestone/5][Aperture Models]]        |                              | Completed Summer 2025      | SkS           |
 |------------------------+------------------------------+----------------------------+---------------|
 | [[https://github.com/nrao/astrohack/milestone/7][Other Telescopes]]       | [[https://github.com/nrao/astrohack/wiki/Development-Plan#different-antenna-designs][Different Antenna designs]]    | Not Started                |               |
 |------------------------+------------------------------+----------------------------+---------------|
@@ -40,9 +40,9 @@ This document tracks the major development challenges foreseen for astrohack.
 ** Holography
 
 Holographies with the VLA are well supported and in the final stages
-of validation.  Tests against AIPS have resulted in corrections being
+of validation. Tests against AIPS have resulted in corrections being
 very similar, with 95% agreement in screw corrections between the two
-softwares.  Another validation test that has been carried out is
+softwares. Another validation test that has been carried out is
 comparing antenna surfaces between On-the-fly and step
 holographies. This AIPS independent test shows a recoverability of
 screw adjustments that is > 95%.
@@ -58,10 +58,8 @@ its validation is slated to start in the last quarter of 2024.
 The need for the inclusion of antenna pointing corrections in
 astrohack has been identified in the first quarter of FY2025.
 Currently there is no implementation of this in astrohack. Effort on
-this front is slated to begin 2025, Probably after the initial round
-of tests with the ngVLA antenna prototype.
-
-
+this front is slated to begin in 2026, Probably around the time of the
+initial round of tests with the ngVLA antenna prototype.
 
 * ALMA Support
 
@@ -111,25 +109,26 @@ this kind of data is ongoing.
 
 * ngVLA Support
 
-ngVLA Support will add several new challenges to astrohack that can't
-be completely foreseen as of now, However, two challenges are already
-foreseen, the impacts of the new optical design and the new type of
-panel arrangement on the antenna surface.
+ngVLA Support has been added to astrohack in the summer of 2025. When
+holographic tests start several new challenges that can't be
+completely foreseen might appear, but the original chalenges due to the
+new optical design and the panel layout have been solved.
 
-Most developments for ngVLA support are expected to be operational for
-the initial round of tests slated to begin in March 2025.
+ngVLA holography tests will probably start in spring 2026 for band X
+and in fall 2026 for the band Q.
 
 ** New optical design (Phase fitting)
 
 The new optical design introduces several new challenges, the most
 impactful for astrohack is the fact that the new design uses shaped
 optics. The usage of shaped optics requires that we compute light
-paths numerically, which impacts how focus and pointing errors are
-corrected in aperture phases.
+paths numerically, or do a generic aproach by using Zernike Polynomials.
 
-A need for a fast ray-tracing solution has been identified and efforts
-are underway to produce a fast ray-tracing phase fitting code to
-correct aperture phases.
+The path chosen by astrohack was to use Zernike Polynomials as the
+fitting results for the aperture can be used to create a phase model
+that can then be subtracted from the aperture phase to remove larger
+scale phase fluctuations, making it suitable for panel adjustments.
+
 
 *** Secondary mirror effects
 
@@ -149,12 +148,18 @@ panels that will no longer be valid for the NGVLA.
 The NGVLA panels will be approximately rectangular and arranged on a
 grid, requiring a new strategy on how to assign pixels to panels.
 
+This new strategy has been implemented with Shapely using polygons to
+represent the shape of the panels. Assign a pixel to a panel is now
+done by testing if the pixel is inside the panel polygons.
+
 
 * Aperture Models
 The creation of aperture models for the telescopes in intended to help
-in advanced imaging techniques.  The expected route here is that we
-will be able to add some code already written by SkK to fit Zernicke
-Polynomials to apertures produced by /astrohack.holog/.
+in advanced imaging techniques. For this purpouse and also for a new
+way to correcting aperture phases, astrohack has implemented Zernike
+Polynomial fitting of apertures. Shortly after the creation of the
+apertures Zernike Polynomial models are created for each of the
+available correlations.
 
 * Support for other telescopes
 
