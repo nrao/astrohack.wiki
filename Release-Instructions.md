@@ -1,14 +1,14 @@
 ## Locally
 1. Go to your local git installation of astrohack.
-2. Checkout the main branch.
-3. Merge the astrohack-dev branch onto main to bring in the latest developments.
-4. Run the release script choosing the apropriate version bumping,
+2. Checkout the stable branch.
+3. Merge the main branch onto stable to bring in the latest developments.
+4. Run the release script choosing the appropriate version bumping,
    minor (default), major or revision (Make sure to cleanup any
    notebook data before running this script so that notebook reflects
    actual user experience with downloads).
 5. Push the changes to github if this was not done by the release script
-6. Checkout the astrohack-dev branch and merge main onto it to bring
-   the version bump to atrohack-dev.
+6. Checkout the main branch and merge main onto it to bring
+   the version bump to main.
 
 
 ## Github
